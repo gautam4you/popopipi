@@ -29,20 +29,11 @@
 {
 		"name": "Aashiqanaa",
 		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "https://sonic.onlineaudience.co.uk/8114/stream",
+		"url": "https://mars.streamerr.co/8154/stream",
 		"samplerate": "",
 		"pub": "30-03-2023",
 		"cat": "Hindi,Bollywood,Web",
 		"image": "https://onlineradiofm.in/assets/image/radio/180/radioaashiqanaa.png"
-	},
-{
-		"name": "Jaagriti FM",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "https://radio.sibercdn.com/Radio_Jaagriti-15/index.m3u8",
-		"samplerate": "",
-		"pub": "30-03-2023",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://cdn.webrad.io/images/logos/trinidadradiostations-net/jaagriti.png"
 	},
 {
 		"name": "Radio Rimjhim",
@@ -52,24 +43,6 @@
 		"pub": "30-03-2023",
 		"cat": "Hindi,Bollywood,Web",
 		"image": "https://onlineradiofm.in/assets/image/radio/180/rimjhim.png"
-	},
-{
-		"name": "Radio Baingan",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "https://stream-012.zeno.fm/eyxg23ky4x8uv",
-		"samplerate": "",
-		"pub": "26-03-2023",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://liveradios.in/wp-content/uploads/Radio-Baingan.jpg"
-	},
-{
-		"name": "Old Monk Radio",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "https://stream-53.zeno.fm/pr0zc64zdy8uv",
-		"samplerate": "",
-		"pub": "26-03-2023",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://static2.mytuner.mobi/media/tvos_radios/dvtvEcVYCB.png"
 	},
 {
 		"name": "Mohabbat Radio",
@@ -143,23 +116,14 @@
 		"cat": "Hindi,Bollywood,Web",
 		"image": "https://radiosindia.com/images/radio90fm.jpg"
 	},
-   {
-		"name": "Radio Dabang",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "https://stream.rcast.net/62178",
-		"samplerate": "",
-		"pub": "14-03-2023",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://liveradios.in/wp-content/uploads/dabanj.jpg"
-	},
 	{
 		"name": "IndiFun FM",
 		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "http://162.241.114.203:7000/stream/1/",
+		"url": "https://indifun.net/indifun-radio.m3u",
 		"samplerate": "",
 		"pub": "13-11-2022",
 		"cat": "Hindi,Bollywood,Web",
-		"image": "https://cdn.webrad.io/images/logos/onlineradios-in/indifun.png"
+		"image": "https://static.mytuner.mobi/media/tvos_radios/330/indifun-radio.94bbf3e2.png"
 	},
 	{
 		"name": "Masti AU",
@@ -204,7 +168,7 @@
 		"samplerate": "",
 		"pub": "27-11-2021",
 		"cat": "Hindi,Bollywood,Web",
-		"image": "pic/gaanepurane.png"
+		"image": "https://radio-in.com/wp-content/uploads/2025/02/Untitled-2-ezgif.com-optijpeg-2-1-330x330.jpg"
 	},
 	{
 		"name": "Hindi Gold Radio",
