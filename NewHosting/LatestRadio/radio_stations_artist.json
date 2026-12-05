@@ -119,7 +119,7 @@
 	{
 		"name": "IndiFun FM",
 		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "https://indifun.net/indifun-radio.m3u",
+		"url": "http://indifun.net:7000/;",
 		"samplerate": "",
 		"pub": "13-11-2022",
 		"cat": "Hindi,Bollywood,Web",
