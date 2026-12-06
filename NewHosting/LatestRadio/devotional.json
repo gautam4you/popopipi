@@ -1,179 +1,61 @@
 [
- {
-    "category": "Bhakthi Radios",
-    "logo": "http://hindiradioapp.com/images/bhakthisagar.webp",
-    "name": "Bhakti Sagar",
-    "url": "http://103.16.47.70:7777/;"
-  },
- {
-    "category": "Bhakthi Radios",
-    "logo": "http://hindiradioapp.com/images/devimaa.webp",
-    "name": "Radio Devi Maa",
-    "url": "http://ibadat.out.airtime.pro:8000/ibadat_a"
-  },
-  {
-    "category": "Bhakthi Radios",
-    "logo": "http://hindiradioapp.com/images/saigayatri.webp",
-    "name": "Sai Gayathri",
-    "url": "https://stream.sssmediacentre.org:8443/saigayathri"
-  },
-  {
-    "category": "Bhakthi Radios",
-    "logo": "http://hindiradioapp.com/images/gayatrimantra.webp",
-    "name": "Gayathri Mantra",
-    "url": "https://stream.sssmediacentre.org:8443/gayathri"
-  },
-  {
-    "category": "Bhakthi Radios",
-    "logo": "http://hindiradioapp.com/images/shivpanchakshari.webp",
-    "name": "Shiv Panchakshari",
-    "url": "https://stream.sssmediacentre.org:8443/shivapanchakshari"
-  },
-  {
-    "category": "Bhakthi Radios",
-    "logo": "http://hindiradioapp.com/images/prasanthi.webp",
-    "name": "Sai Prasanthi",
-    "url": "https://stream.sssmediacentre.org:8443/asia"
-  },
-{
-    "category": "Bhakthi Radios",
-    "logo": "http://hindiradioapp.com/images/babaramdev.webp",
-    "name": "Baba Ramdev Radio",
-    "url": "http://broadcast.campusradio.rocks/index.php/stream?id=159"
-  },
-    	{
-		"name": "Bhakti Sangeet",
-		"name_h": "4KSt4KSV4KWN4KSk4KS/IOCkuOCkguCkl+ClgOCkpA==",
-		"url": "http://stream.zeno.fm/ut3kgm1vsa0uv",
-		"samplerate": "",
-		"category": "Hindi,Bollywood,Web",
-		"pub": "09-12-2020",
-		"logo": "https://live.staticflickr.com/65535/50427082341_dfd0424476_n.jpg"
-	},
-       {
-    "name": "2B! Radio Sangam Shri Ram",
-    "name_h": "MiDgpKzgpYAhIOCksOClh+CkoeCkv+Ckr+CliyDgpLjgpILgpJfgpK4g4KS24KWN4KSw4KWAIOCksOCkvuCkrg==",
-    "url": "http://dard.out.airtime.pro:8000/dard_a",
-    "samplerate": "",
-    "category": "Hindi,Devotional",
-    "logo": "https://raw.githubusercontent.com/gautam4you/popopipi/master/pic/shreeram.png",
-    "pub": "19-10-2018"
-  },
-  {
-    "name": "2B! Radio Sangam Shiva",
-    "name_h": "MiDgpKzgpYAhIOCksOClh+CkoeCkv+Ckr+CliyDgpLjgpILgpJfgpK4g4KS24KS/4KS1",
-    "url": "http://hot.out.airtime.pro:8000/hot_a",
-    "samplerate": "",
-    "category": "Hindi,Devotional",
-    "logo": "https://raw.githubusercontent.com/gautam4you/popopipi/master/pic/shivame.png",
-    "pub": "19-10-2018"
-  },
-  {
-    "name": "2B! Radio Sangam Krishna",
-    "name_h": "MiDgpKzgpYAhIOCksOClh+CkoeCkv+Ckr+CliyDgpLjgpILgpJfgpK4g4KSV4KWD4KS34KWN4KSj",
-    "url": "http://millenniumhits.out.airtime.pro:8000/millenniumhits_a",
-    "samplerate": "",
-    "category": "Hindi,Devotional",
-    "logo": "https://raw.githubusercontent.com/gautam4you/popopipi/master/pic/krishna.png",
-    "pub": "19-10-2018"
-  },
-  {
-    "name": "2B! Radio Sangam Guruvar",
-    "name_h": "MiDgpKzgpYAhIOCksOClh+CkoeCkv+Ckr+CliyDgpLjgpILgpJfgpK4g4KSX4KWB4KSw4KWB4KS14KS+4KSw",
-    "url": "http://iskon2b.out.airtime.pro:8000/iskon2b_a",
-    "samplerate": "",
-    "category": "Hindi,Devotional",
-    "logo": "https://raw.githubusercontent.com/gautam4you/popopipi/master/pic/gurun.png",
-    "pub": "19-10-2018"
-  },
-  {
-    "name": "2B! Radio Sangam Ganesha",
-    "name_h": "MiDgpKzgpYAhIOCksOClh+CkoeCkv+Ckr+CliyDgpLjgpILgpJfgpK4g4KSX4KSj4KWH4KS2",
-    "url": "http://radio2bindia.out.airtime.pro:8000/radio2bindia_a",
-    "samplerate": "",
-    "category": "Hindi,Devotional",
-    "logo": "https://raw.githubusercontent.com/gautam4you/popopipi/master/pic/ganesh.png",
-    "pub": "19-10-2018"
-  },
-   {
-    "name": "Radio City Smaran",
-    "name_h": "4KS24KWH4KSu4KS+4KSw4KWCIOCkreCkleCljeCkpOCkvyDgpLDgpYfgpKHgpL/gpK/gpYs=",
-    "url": "http://69.162.124.24:8888/Smaran",
-    "samplerate": "",
-    "category": "Hindi,Devotional",
-    "logo": "http://hindiradioapp.com/images/radiocitysmaran.webp",
-    "pub": "12-12-2019"
-  },
-  {
-    "name": "Bhakti World - Shiva  ",
-    "name_h": "4KSt4KSV4KWN4KSk4KS/IOCkteCkv+CktuCljeCktSAtIOCktuCkv+CktQ==",
-    "url": "http://hot.out.airtime.pro:8000/hot_a",
-    "samplerate": "",
-    "category": "Hindi,Devotional",
-    "logo": "https://raw.githubusercontent.com/gautam4you/popopipi/master/pic/shiva.png",
-    "pub": "27-08-2019"
-  },
-  {
-    "name": "Bhakti World - Hanuman  ",
-    "name_h": "4KSt4KSV4KWN4KSk4KS/IOCkteCkv+CktuCljeCktSAtIOCkueCkqOClgeCkruCkvuCkqA==",
-    "url": "http://2bhanuman.out.airtime.pro:8000/2bhanuman_a",
-    "samplerate": "",
-    "category": "Hindi,Devotional",
-    "logo": "https://raw.githubusercontent.com/gautam4you/popopipi/master/pic/hanuman.jpg",
-    "pub": "27-08-2019"
-  },
-  {
-    "name": "Bhakti World - Ganesh  ",
-    "name_h": "4KSt4KSV4KWN4KSk4KS/IOCkteCkv+CktuCljeCktSAtIOCkl+Cko+Clh+Cktg==",
-    "url": "http://radio2bindia.out.airtime.pro:8000/radio2bindia_a",
-    "samplerate": "",
-    "category": "Hindi,Devotional",
-    "logo": "https://raw.githubusercontent.com/gautam4you/popopipi/master/pic/ganesha.jpg",
-    "pub": "27-08-2019"
-  },
-  {
-    "name": "Bhakti World  ",
-    "name_h": "4KSt4KSV4KWN4KSk4KS/IOCknOCkl+CkpA==",
-    "url": "http://ibadat.out.airtime.pro:8000/ibadat_a",
-    "samplerate": "",
-    "category": "Hindi,Devotional",
-    "logo": "https://cdn.onlineradiobox.com/img/logo/8/79898.v1.png",
-    "pub": "27-08-2019"
-  },
-   {
-    "name": "Bhakti Sagar ",
-    "name_h": "4KSt4KSc4KSoIOCksOClh+CkoeCkv+Ckr+Cliw==",
-    "url": "http://103.16.47.70:7777/;",
-    "samplerate": "",
-    "category": "Hindi,Devotional",
-    "logo": "http://shortfilmsite.com/images/bhakthisagar.jpg",
-    "pub": "17-08-2019"
-  },
-{
-"name": "TWR India",
-"url": "https://fm.radio882.com/radio/8020/hindi.mp3",
-"logo": "http://shortfilmsite.com/images/twrindia.jpg",
-"category": "Devotional Radios"
-},{
-"name": "Sanathana Vani",
-"url": "http://eu6.fastcast4u.com:5010/autodj",
-"logo": "http://shortfilmsite.com/images/sanathanavani.jpg",
-"category": "Devotional Radios"
-},{
-"name": "Bible Radio FM",
-"url": "http://genesis.liveaudiosystems.com:8060/stream",
-"logo": "http://shortfilmsite.com/images/brfm.jpg",
-"category": "Devotional Radios"
-},{
-"name": "Jinvani",
-"url": "http://s4.voscast.com:7756/;",
-"logo": "http://shortfilmsite.com/images/jinvani.jpg",
-"category": "Devotional Radios"
-},
-{
-"name": "2B! Radio Devi Maa",
-"url": "http://ibadat.out.airtime.pro:8000/ibadat_a",
-"logo": "http://shortfilmsite.com/images/2bradioretro.jpg",
-"category": "Devotional Radios"
-}
-  ]
+  {"logo":"http://tamilfmradios.com/images/aaradhana.webp","name":"Air Aaradhana","url":"https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio003/hlspbaudio003_Auto.m3u8","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/radiodivine.webp","name":"Radio Divine","url":"https://stream.zeno.fm/ut3kgm1vsa0uv","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/ganapathy.webp","name":"Ganesh Radio","url":"https://radio2bindia.out.airtime.pro/radio2bindia_a","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/radiojkyog.webp","name":"Radio JKYog","url":"https://jkyogradio.radioca.st/;/stream","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/tgfradio.webp","name":"TGF Radio","url":"https://centova32.instainternet.com/proxy/tejgyan?mp=/stream","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/krishna.webp","name":"Krishna Radio","url":"http://millenniumhits.out.airtime.pro:8000/millenniumhits_a","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/hare.webp","name":"Hare KRSNA Radio","url":"https://cast5.asurahosting.com/proxy/harekrsn/stream","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/bhakthiradiohindi.webp","name":"Bhakthi Radio City","url":"https://radio.tamilfmradios.com/?id=radiocitybhakthi","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/vishvasradio.webp","name":"Vishvas Radio","url":"http://servidor36-4.brlogic.com:7168/live","category":"Bhakthi Radios"},
+  {"logo":"https://tamilfmradios.com/images/anandprasaran.jpg","name":"Anand Prasaran","url":"https://streamer.radio.co/s753a2aca5/listen","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/radionamaste.jpg","name":"Radio Namaste","url":"https://vm65162.streamerr.co/listen/radio_namaste/radio.mp3","category":"Bhakthi Radios"},
+  {"logo":"https://tamilfmradios.com/images/radiodivyajyoti.jpg","name":"Divya Jyothi","url":"https://cast6.asurahosting.com/proxy/divyajyo/stream","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/sastangradio.webp","name":"Sastang Radio","url":"https://icecast.maxxwave.co.uk/satsang","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/radioguruji.webp","name":"Radio Guruji","url":"https://radio.sanbroz.com/radio/8050/radio.mp3","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/mantrashakthi.webp","name":"Mantra Shakthi Radio","url":"https://djbeat.out.airtime.pro/djbeat_a","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/radioanandha.webp","name":"Radio Ananadha","url":"https://s2.radio.co/sd65cc0e23/listen","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/radiosantasa.webp","name":"Radio Santasa","url":"https://santasa.out.airtime.pro:8000/santasa_a","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/kripalubhakthidhararadio.webp","name":"Kripalu Bhakti Dhara","url":"https://kbd.out.airtime.pro/kbd_a","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/premrasdhara.webp","name":"Prem Ras Dhara","url":"https://brajgopikasevamission.out.airtime.pro/brajgopikasevamission_b","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/sahajatalks.webp","name":"Sahaja English Talks","url":"https://radiosahaja.com:8443/SMradio.mp3","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/sahajatalks.webp","name":"Sahaja Hindi Talks","url":"https://radiosahaja.com:8443/SM2radio.mp3","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/sahajasongs.webp","name":"Sahaja Songs Radio","url":"https://radiosahaja.com:8443/SY3radio.mp3","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/sahajatalks.webp","name":"Sahaja Meditations","url":"https://radiosahaja.com:8443/live1.mp3","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/radiojaagriti.webp","name":"Radio Jaagriti 102.7","url":"https://radio.sibercdn.com/Radio_Jaagriti-15/shoutcast?wmsAuthSign=c2VydmVyX3RpbWU9Mi8xMC8yMDI0IDI6NTg6NTMgUE0maGFzaF92YWx1ZT1qOEVNbHRidnhLK3JnZGdjMU05cndRPT0mdmFsaWRtaW51dGVzPTQ4MCZpZD1ndWVzdHVzZXJAc2liZXJ3bHMuY29tJmNoZWNraXA9ZmFsc2U=","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/rzdevotional.webp","name":"Radio Zindagi Devotional","url":"http://us9.streamingpulse.com:7011/stream","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/sahajayogaradio.webp","name":"Sahaja Yoga Radio","url":"https://radiosahaja.com:8443/SYradio.mp3","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/livekirtan.webp","name":"Live Kirtan - Sri Harmandir Sahib","url":"https://radio.sikhnet.com/proxy/channel9/live","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/bhakthisangeet123.webp","name":"Bhakthi Sangeet","url":"https://stream.zeno.fm/r51n9k1vsa0uv","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/classicradiobhakthisangeet.webp","name":"Classic Bhakthi Sangeet","url":"https://stream.zeno.fm/0p9elrnkeshtv","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/sahajainstrumental.webp","name":"Indian Classical Instrumental","url":"https://radiosahaja.com:8443/Inst1.mp3","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/sahajabhajans.webp","name":"Sahaja Yoga Bhajans","url":"https://radiosahaja.com:8443/SY2radio.mp3","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/hummfijibhajans.webp","name":"Humm Fiji Bhajans","url":"https://playerservices.streamtheworld.com/api/livestream-redirect/KIWIROADIE2_S01.m3u8","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/himalradio.webp","name":"Himal Bhajans","url":"http://streaming.webhostnepal.com/8070/stream","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/guyanabhajan.webp","name":"Bhajans Radio Guyana","url":"http://s5.citrus3.com:8148/stream","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/saimantra.webp","name":"Sai Baba","url":"http://iskon2b.out.airtime.pro:8000/iskon2b_a","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/sairadio.webp","name":"Sai Radio","url":"https://sairadio.net.in/radio/8000/radio.mp3","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/babaramdev.webp","name":"Baba Ramdev Radio","url":"http://broadcast.campusradio.rocks/index.php/stream?id=159","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/manavdharam.webp","name":"Manav Dharam Radio","url":"https://s2.radio.co/scf28863e4/listen","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/prabhujiradio.webp","name":"Prabhuji Radio","url":"http://ais-edge106-live365-dal02.cdnstream.com/a24054","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/aniradhabhajanmusic.webp","name":"Aniruddha Bhajan Radio","url":"http://stream.radiojar.com/b82fazg7whruv","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/meditation.webp","name":"Meditataion","url":"http://djbeat.out.airtime.pro:8000/djbeat_a","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/devimaa.webp","name":"Radio Devi Maa","url":"http://ibadat.out.airtime.pro:8000/ibadat_a","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/radiomangaldhwani.jpg","name":"Radio Mangal Dhwani","url":"https://2radio.shoutcastservices.com/proxy/radiomangal/stream","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/divyaprakaashkasangeet.webp","name":"Divya Prakaash Ka Sangeet","url":"https://stream.zeno.fm/vhuypubvcuhvv","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/2bradioretro.webp","name":"2B Radio Sangam","url":"http://radio2bindia.out.airtime.pro:8000/radio2bindia_b","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/hamuman.webp","name":"2B Radio Hanuman","url":"https://2bhanuman.out.airtime.pro/2bhanuman_a","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/brahmanradio.webp","name":"Brahman Radio","url":"http://malta2044.startdedicated.com:8082/stream","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/sanskarradio.webp","name":"Sanskar Radio","url":"http://radio.canstream.co.uk:8024/live.mp3","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/radiojai.webp","name":"Radio Jai Jinendra","url":"http://malta2044.startdedicated.com:8106/;","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/vedam.webp","name":"Vedam","url":"https://stream.sssmediacentre.org:8443/vedam","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/saigayatri.webp","name":"Sai Gayathri","url":"https://stream.sssmediacentre.org:8443/saigayathri","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/gayatrimantra.webp","name":"Gayathri Mantra","url":"https://stream.sssmediacentre.org:8443/gayathri","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/shivpanchakshari.webp","name":"Shiv Panchakshari","url":"https://stream.sssmediacentre.org:8443/shivapanchakshari","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/radopremchand.webp","name":"Radio Premchand","url":"http://140.238.243.218/radio/8000/radio.mp3","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/prasanthi.webp","name":"Sai Prasanthi","url":"https://stream.sssmediacentre.org:8443/asia","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/bhajan.webp","name":"Sai Bhajan","url":"https://stream.sssmediacentre.org:8443/bhajan","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/gurbani.webp","name":"Gurbani","url":"http://gurbani.out.airtime.pro:8000/gurbani_a","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/ram.webp","name":"Shri Ram","url":"http://dard.out.airtime.pro:8000/dard_a","category":"Bhakthi Radios"},
+  {"logo":"http://tamilfmradios.com/images/shiva.webp","name":"Shiva","url":"http://hot.out.airtime.pro:8000/hot_a","category":"Bhakthi Radios"}
+]
