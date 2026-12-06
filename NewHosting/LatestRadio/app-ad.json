@@ -71,13 +71,6 @@
 
 },
 {
-		"imgLogo": "sponcerd/bhojpuri.png",
-		"playStoreUrl": "https://play.google.com/store/apps/details?id=com.app.bhojpurimixvideo&hl=en",
-		"directLink": "",
-		"info":"Bhojpuri Mixed video songs & Movies"
-
-},
-{
 		"imgLogo": "sponcerd/marathi.png",
 		"playStoreUrl": "https://play.google.com/store/apps/details?id=com.app.marathiradio&hl=en",
 		"directLink": "",
@@ -96,13 +89,6 @@
 		"playStoreUrl": "https://play.google.com/store/apps/details?id=com.app.satyanarayanakatha&hl=en",
 		"directLink": "",
 		"info":"Satyanarayan Katha"
-
-},
-{
-		"imgLogo": "sponcerd/vk.png",
-		"playStoreUrl": "https://play.google.com/store/apps/details?id=com.app.vikrambetaal&hl=en",
-		"directLink": "",
-		"info":"Vikram Aur Betaal "
 
 }
   ]
