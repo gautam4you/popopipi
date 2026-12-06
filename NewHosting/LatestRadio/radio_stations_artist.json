@@ -1,1041 +1,1478 @@
 [
-	{
-		"name": "Mixify Radio",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "https://server.mixify.in/listen/listen/radio.mp3",
-		"samplerate": "",
-		"pub": "04-04-2025",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://static.mytuner.mobi/media/radios-150px/053/mixify.03b7db7a.png"
-	},
-{
-		"name": "Radio Ragini",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "http://malta2044.startdedicated.com:8090/stream",
-		"samplerate": "",
-		"pub": "31-03-2023",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://tamilfmradios.com/images/radioraagini.webp"
-	},
-{
-		"name": "Ratnagiri Fresh FM",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "https://stream-026.zeno.fm/rxq8uv39c8zuv",
-		"samplerate": "",
-		"pub": "30-03-2023",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://liveradios.in/wp-content/uploads/ratnagiri-fresh-fm.jpg"
-	},
-{
-		"name": "Aashiqanaa",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "https://mars.streamerr.co/8154/stream",
-		"samplerate": "",
-		"pub": "30-03-2023",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://onlineradiofm.in/assets/image/radio/180/radioaashiqanaa.png"
-	},
-{
-		"name": "Radio Rimjhim",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "https://streamasiacdn.atc-labs.com/radiorimjhim.aac",
-		"samplerate": "",
-		"pub": "30-03-2023",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://onlineradiofm.in/assets/image/radio/180/rimjhim.png"
-	},
-{
-		"name": "Mohabbat Radio",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "http://stream.zeno.fm/t2ekq8zsgtzuv",
-		"samplerate": "",
-		"pub": "26-03-2023",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://tamilfmradios.com/images/mohabbatradio.webp"
-	},
-{
-		"name": "Bollywood dance",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "http://drive.uber.radio/uber/bollywooddance/icecast.audio",
-		"samplerate": "",
-		"pub": "19-03-2023",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "http://hindiradioapp.com/images/bollywooddance.webp"
-	},
-{
-		"name": "Workout Radio",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "https://drive.uber.radio/uber/sportifybollywood/icecast.audio",
-		"samplerate": "",
-		"pub": "19-03-2023",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "http://hindiradioapp.com/images/bollywoodworkout.webp"
-	},
-{
-		"name": "Bollywood 90s",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "http://stream.zeno.fm/fdgs82xkzhhvv",
-		"samplerate": "",
-		"pub": "19-03-2023",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "http://hindiradioapp.com/images/bollywood90s.webp"
-	},
-{
-		"name": "Bollywood 90s Romantic",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "http://158.69.254.140:8098/stream",
-		"samplerate": "",
-		"pub": "19-03-2023",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "http://hindiradioapp.com/images/90soldhitsh.webp"
-	},
-	{
-		"name": "Radio Srinagar",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "http://streaming01.x-6.nl:8000/;",
-		"samplerate": "",
-		"pub": "14-03-2023",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "http://cdn.onlineradiobox.com/img/l/4/3924.v3.png"
-	},
-	 {
-		"name": "Radio Haryanvi",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "http://weareharyanvi.com:8000/listen",
-		"samplerate": "",
-		"pub": "14-03-2023",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://onlineradiofm.in/assets/image/radio/180/radio-hayarani.png"
-	},
-	 {
-		"name": "Radio 90.5 FM",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "https://ice42.securenetsystems.net/CR90?type=.mp3",
-		"samplerate": "",
-		"pub": "14-03-2023",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://radiosindia.com/images/radio90fm.jpg"
-	},
-	{
-		"name": "IndiFun FM",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "http://indifun.net:7000/;",
-		"samplerate": "",
-		"pub": "13-11-2022",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://static.mytuner.mobi/media/tvos_radios/330/indifun-radio.94bbf3e2.png"
-	},
-	{
-		"name": "Masti AU",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "http://162.244.80.118:9460/;stream.mp3",
-		"samplerate": "",
-		"pub": "23-12-2021",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://oiradio.co/assets/images/stations/5/51ae8c826a9cd2878f4851e61a3daeb7.jpg"
-	},
-	{
-		"name": "Radio FM Bollywood",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "https://s3.radio.co/s2f19d44d0/listen",
-		"samplerate": "",
-		"pub": "17-12-2021",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "http://hindiradioapp.com/images/radiofmbollywood.jpg"
-	},
-	{
-		"name": "Neha Kakkar",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "http://drive.uber.radio/uber/bollywoodneharkakkar/icecast.audio",
-		"samplerate": "",
-		"pub": "08-12-2021",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "http://hindiradioapp.com/images/neka.jpg"
-	},
-	{
-		"name": "Radio Badal",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "https://stream-27.zeno.fm/nhrtcxg09u8uv",
-		"samplerate": "",
-		"pub": "13-03-2023",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://liveradios.in/wp-content/uploads/radiobadal.jpg"
-	},
-	{
-		"name": "Radio Gaane Purane",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "https://node-19.zeno.fm/6n6ewddtad0uv",
-		"samplerate": "",
-		"pub": "27-11-2021",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://radio-in.com/wp-content/uploads/2025/02/Untitled-2-ezgif.com-optijpeg-2-1-330x330.jpg"
-	},
-	{
-		"name": "Hindi Gold Radio",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "http://azuracast.vibesounds.in:8010/radio.mp3",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "http://hindiradioapp.com/images/hindigold.jpg"
-	},
-	{
-		"name": "Radio Namkin",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "http://malta2044.startdedicated.com:8888/stream",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "http://hindiradioapp.com/images/radionamkin.jpg"
-	},
-	 {
-		"name": "Sunidhi chauhan",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "https://drive.uber.radio/uber/bollywoodsunidhichauhan/icecast.audio",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://i1.sndcdn.com/artworks-000028560363-e4h5bw-t500x500.jpg"
-	},{
-		"name": "Honey Singh",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "https://drive.uber.radio/uber/bollywoodyoyohoneysingh/icecast.audio",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://images.8tracks.com/cover/i/000/495/332/honey-singh-2436.jpg"
-	},
-	{
-		"name": "Atif aslam",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "https://drive.uber.radio/uber/bollywoodatifaslam/icecast.audio",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://www.filmibeat.com/img/popcorn/profile_photos/atif-aslam-774.jpg"
-	},{
-		"name": "Sonu nigam",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "http://drive.uber.radio/uber/bollywoodsonunigam/icecast.audio",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://cdn.citatis.com/img/a/14/21204.v8.jpg"
-	},
-	 {
-		"name": "Badshah Radio",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "http://drive.uber.radio/uber/bollywoodbadshah/icecast.audio",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "http://hindiradioapp.com/images/badshah.jpg"
-	},{
-		"name": "Armaan Malik",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "http://drive.uber.radio/uber/bollywoodarmaanmalik/icecast.audio",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "http://hindiradioapp.com/images/armaan.jpg"
-	},
-	{
-		"name": "Radio Retro Bollywood",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOClh+Ckn+CljeCksOCliyDgpKzgpYngpLLgpYDgpLXgpYHgpKE=",
-		"url": "http://stream.zeno.fm/g372rxef798uv",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://farm5.staticflickr.com/4494/23882771378_9607330705_z.jpg"
-	},
-	{
-		"name": "Alka yagni",
-		"name_h": "TWlyY2hpIFRvb3RhIERpbA==",
-		"url": "https://shemaroomusicradio.shemaroo.com/bollywoodmusic/alkayagnik_aac/playlist.m3u8",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"pub": "13-11-2021",
-		"image": "https://media2.bollywoodhungama.in/wp-content/uploads/2016/12/Alka-Yagnik2-346x260.jpg"
-	},
-	{
-		"name": "Radio Adda",
-		"name_h": "TWlyY2hpIFRvb3RhIERpbA==",
-		"url": "http://adda.riggrodigital.com:8160/stream",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"pub": "27-09-2021",
-		"image": "http://shortfilmsite.com/images/radioadda.jpg"
-	},
-	{
-		"name": "Himal Classics",
-		"name_h": "TWlyY2hpIFRvb3RhIERpbA==",
-		"url": "https://streaming.webhostnepal.com/8012/stream",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"pub": "27-09-2021",
-		"image": "http://shortfilmsite.com/images/himalradio.jpg"
-	},
-	{
-		"name": "Radio WOW",
-		"name_h": "TWlyY2hpIFRvb3RhIERpbA==",
-		"url": "http://stream.zeno.fm/c6k6mdbst5quv",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"pub": "23-09-2021",
-		"image": "http://shortfilmsite.com/images/radiowow.jpg"
-	},
-	{
-		"name": "Desi Dance",
-		"name_h": "TWlyY2hpIFRvb3RhIERpbA==",
-		"url": "https://usa6.fastcast4u.com/proxy/vinsingh?mp=/stream",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"pub": "23-09-2021",
-		"image": "http://shortfilmsite.com/images/desidance.jpg"
-	},
-	{
-		"name": "Desi Hits 2000",
-		"name_h": "TWlyY2hpIFRvb3RhIERpbA==",
-		"url": "https://www.desizoneradio.com/relay2",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"pub": "23-09-2021",
-		"image": "https://liveradios.in/wp-content/uploads/desi-hits.jpg"
-	},
-		{
-		"name": "Big Melodies",
-		"name_h": "TWlyY2hpIFRvb3RhIERpbA==",
-		"url": "https://funasia.streamguys1.com/live9",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"pub": "02-07-2021",
-		"image": "http://shortfilmsite.com/images/bigmelodies.jpg"
-	},
-	{
-		"name": "Radio Tarana",
-		"name_h": "TWlyY2hpIFRvb3RhIERpbA==",
-		"url": "https://peridot.streamguys1.com:7150/Tarana.aac",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"pub": "20-03-2021",
-		"image": "https://www.stuff.co.nz/tarana/_jcr_content/section-logo/logo-image.img.png/1539036926568.png"
-	},
-	{
-		"name": "Naya Andaz Radio",
-		"name_h": "UmFkaW8gRGhvb20gSGluZGk=",
-		"url": "http://radionayaandaz.out.airtime.pro:8000/radionayaandaz_a",
-		"samplerate": "",
-		"cat": "Hindi,bollywood",
-		"pub": "17-09-2021",
-		"image": "http://shortfilmsite.com/images/nayaandaz.jpg"
-
-	},
-	{
-		"name": "Radio Dhoom Hindi",
-		"name_h": "UmFkaW8gRGhvb20gSGluZGk=",
-		"url": "http://ca7.rcast.net:8018/;stream.mp3",
-		"samplerate": "",
-		"cat": "Hindi,bollywood",
-		"pub": "01-09-2021",
-		"image": "http://shortfilmsite.com/images/radiodhoom.jpg"
-
-	},
-	{
-		"name": "Radio Badal",
-		"name_h": "TWlyY2hpIFRvb3RhIERpbA==",
-		"url": "https://node-11.zeno.fm/nhrtcxg09u8uv",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"pub": "01-09-2021",
-		"image": "https://storage.googleapis.com/hamropatro_image/radio_logo/new_logo/Radio_Baadal.jpg"
-	},{
-		"name": "Radio Sangam UK",
-		"name_h": "TWlyY2hpIFRvb3RhIERpbA==",
-		"url": "http://streaming.radio.co/s58948a3f0/listen",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"pub": "19-07-2021",
-		"image": "http://shortfilmsite.com/images/radiosangamuk.jpg"
-	},
- {
-		"name": "Bolly 92.3 FM",
-		"name_h": "TWlyY2hpIFRvb3RhIERpbA==",
-		"url": "http://www.streamcontrol.net:12010/;",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"pub": "20-07-2021",
-		"image": "http://shortfilmsite.com/images/bolly923fm.jpg"
-	},
-	{
-		"name": "Kishor Kumar",
-		"name_h": "TWlyY2hpIFRvb3RhIERpbA==",
-		"url": "https://node-11.zeno.fm/0ghtfp8ztm0uv.aac",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"pub": "25-06-2021",
-		"image": "https://onlineradiofm.in/assets/image/radio/180/kishhorekumar.png"
-	},
-		{
-		"name": "Air Vividh Bharati",
-		"name_h": "4KSP4KSv4KSwIOCkteCkv+CktiDgpK3gpL7gpLDgpKTgpYA=",
-		"url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8",
-		"samplerate": "44100",
-		"pub": "11-07-2020",
-		"image": "pic/vividh.png"
-
-	},
-	{
-		"name": "Radio Faza",
-		"name_h": "TWlyY2hpIFRvb3RhIERpbA==",
-		"url": "http://209.97.134.54:8000/radiofaza",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"pub": "11-02-2021",
-		"image": "http://shortfilmsite.com/images/radiofaza.jpg"
-	},
-	{
-		"name": "Bhakti Sangeet",
-		"name_h": "4KSt4KSV4KWN4KSk4KS/IOCkuOCkguCkl+ClgOCkpA==",
-		"url": "http://stream.zeno.fm/ut3kgm1vsa0uv",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"pub": "09-12-2020",
-		"image": "https://live.staticflickr.com/65535/50427082341_dfd0424476_n.jpg"
-	},
-	{
-		"name": "Radio shruti",
-		"name_h": "UmFkaW8gc2hydXRpIA==",
-		"url": "https://rs.suricloud.com/radio/8000/radio.mp3",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"pub": "08-12-2020",
-		"image": "https://radiosindia.com/images/radioshruti.jpg"
-	},
-	{
-		"name": "Lata Mangeshkar",
-		"name_h": "TGF0YSBNYW5nZXNoa2Fy",
-		"url": "http://stream.zeno.fm/87xam8pf7tzuv",
-		"samplerate": "",
-		"cat": "Artist",
-		"pub": "24-11-2020",
-		"image": "http://shortfilmsite.com/images/latamangeshkarradio.jpg"
-
-	},
-	{
-		"name": "Asha Bhosle Radio",
-		"name_h": "QXNoYSBCaG9zbGUgUmFkaW8=",
-		"url": "http://stream.zenolive.com/55dqsbewxwzuv",
-		"samplerate": "",
-		"cat": "Artist",
-		"pub": "24-11-2020",
-		"image": "http://shortfilmsite.com/images/ashabhosleradio.jpg"
-
-	},
-{
-		"name": "AIR Patiala",
-		"name_h": "QUlSIFBhdGlhbGE=",
-		"url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio163/playlist.m3u8",
-		"samplerate": "",
-		"cat": "Bollywood",
-		"image": "pic/air-patiala.jpg",
-		"pub": "28-11-2020"
-	},
-{
-		"name": "AIR Bhatinda",
-		"name_h": "QUlSIEJoYXRpbmRh",
-		"url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio117/playlist.m3u8",
-		"samplerate": "",
-		"cat": "Bollywood",
-		"image": "pic/air-bhatinda.jpg",
-		"pub": "28-11-2020"
-	},
-	{
-		"name": "Big FM 106.2",
-		"name_h": "4KSs4KS/4KSXIOCkj+Ckq+Ckj+CkriAxMDYuMg==",
-		"url": "https://funasia.streamguys1.com/live4",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://cdn-profiles.tunein.com/s7534/images/logoq.jpg?t=1",
-		"pub": "24-01-2021"
-	},
-
-	{
-		"name": "Radio Anardana",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCkheCkqOCkvuCksOCkpuCkvuCkqOCkvg==",
-		"url": "http://85.25.185.202:8055/;",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "http://shortfilmsite.com/images/radioanardana.jpg",
-		"pub": "27-08-2020"
-	},
-	{
-		"name": "Bolly Hits Radio",
-		"name_h": "4KSs4KWL4KSy4KWAIOCkueCkv+Ckn+CljeCkuCDgpLDgpYfgpKHgpL/gpK/gpYs=",
-		"url": "https://hoth.alonhosting.com:1100/stream",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "http://shortfilmsite.com/images/bollyhitsradio.jpg",
-		"pub": "11-07-2020"
-	},
-	{
-		"name": "Eawaz Radio",
-		"name_h": "4KSP4KS14KS+4KSc4KS8IOCksOClh+CkoeCkv+Ckr+Cliw==",
-		"url": "http://s23.myradiostream.com:7764/;",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "http://shortfilmsite.com/images/eawazradio.jpg",
-		"pub": "05-07-2020"
-	},
-	{
-		"name": "Radio Jhanj",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCkneCkvuCkgeCknQ==",
-		"url": "http://jhanj.riggrodigital.com:8046/stream",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "http://shortfilmsite.com/images/radiojhanj.jpg",
-		"pub": "05-07-2020"
-	},
-	{
-		"name": "Radio Saptrang",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCkuOCkquCljeCkpOCkguCklw==",
-		"url": "http://malta2044.startdedicated.com:8138/stream",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "http://shortfilmsite.com/images/radiosaptarang.jpg",
-		"pub": "05-07-2020"
-	},
-	{
-		"name": "Jus Radio",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCknOClguCkuA==",
-		"url": "http://juspunjabradio.serverroom.us:6680/;",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "http://shortfilmsite.com/images/jusradio.jpg",
-		"pub": "05-07-2020"
-	},
-	{
-		"name": "RC Caprice",
-		"name_h": "4KSG4KSw4KS44KWAIOCkleCliOCkquCljeCksOCkv+CkuA==",
-		"url": "http://79.120.39.202:9089/;",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "http://shortfilmsite.com/images/radiorccaprice.jpg",
-		"pub": "05-07-2020"
-	},
-	{
-		"name": "Kissan Radio",
-		"name_h": "S2lzc2FuIFJhZGlv",
-		"url": "http://streamasiacdn.atc-labs.com/kisanfm.aac",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "http://shortfilmsite.com/images/kissanradio.jpg",
-		"pub": "11-07-2020"
-	},
-	{
-		"name": "Shuddh desi Radio",
-		"name_h": "4KS24KWB4KSm4KWN4KSnIOCkpuClh+CkuOClgCDgpLDgpYfgpKHgpL/gpK/gpYs=",
-		"url": "https://streamer.radio.co/se30891e37/low",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "http://shortfilmsite.com/images/shuddhdesiradio.jpg",
-		"pub": "28-06-2020"
-	},
-	{
-		"name": "Bollywood Radio and Beyond",
-		"name_h": "4KSs4KWJ4KSy4KWA4KS14KWB4KShIOCksOClh+CkoeCkv+Ckr+CliyDgpJTgpLAg4KSq4KSw4KWH",
-		"url": "http://185.80.220.12:8046/stream",
-		"samplerate": "",
-		"cat": "Hindi,bollywood",
-		"image": "pic/bollywood-beyond11.png",
-		"pub": "01-04-2020"
-	},
-	{
-		"name": "Radio Rasonic",
-		"name_h": "UmFkaW8gUmFzb25pYw==",
-		"url": "http://108.59.9.147:8136/;",
-		"samplerate": "",
-		"cat": "Hindi,bollywood",
-		"image": "http://shortfilmsite.com/images/radiorasonic.jpg",
-		"pub": "22-01-2020"
-	},
-	{
-		"name": "Hot Now Bollywood",
-		"name_h": "SG90IE5vdyBCb2xseXdvb2Q=",
-		"url": "http://103.16.47.70:7222/;stream.mp3",
-		"samplerate": "",
-		"cat": "Hindi,bollywood",
-		"image": "http://shortfilmsite.com/images/hotnowbollywoodradio1.jpg",
-		"pub": "15-01-2020"
-	},
-	{
-		"name": "Suvidha Radio",
-		"name_h": "4KS44KWB4KS14KS/4KSn4KS+IOCksOClh+CkoeCkv+Ckr+Cliw==",
-		"url": "http://79.143.187.96:8053/live",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://cdn.webrad.io/images/logos/onlineradios-in/suvidha-hindi.png",
-		"pub": "15-09-2018"
-	},
-	{
-		"name": "Rangeela Radio",
-		"name_h": "UmFuZ2VlbGEgUmFkaW8=",
-		"url": "http://malta2044.startdedicated.com:8134/stream",
-		"samplerate": "",
-		"cat": "Hindi,bollywood",
-		"image": "http://shortfilmsite.com/images/rangeelaradio.jpg",
-		"pub": "09-01-2020"
-	},
-	{
-		"name": "HUMM FM  ",
-		"name_h": "4KS54KSu4KWN4KSuIOCkj+Ckq+Ckj+Ckrg==",
-		"url": "https://cp12.serverse.com/proxy/hummfm?mp=/live",
-		"samplerate": "",
-		"cat": "Hindi,web",
-		"image": "https://pbs.twimg.com/profile_images/1024400715895136256/ya7ODreI_400x400.jpg",
-		"pub": "07-09-2019"
-	},
-	{
-		"name": "Namkin Radio",
-		"name_h": "TmFta2luIOCksOClh+CkoeCkv+Ckr+Cliw==",
-		"url": "http://malta2044.startdedicated.com:8888/stream",
-		"samplerate": "44100",
-		"cat": "Hindi,Bollywood",
-		"image": "https://cdn.onlineradios.net/hindiradios/assets/img/radio-logos/radio-namkin-ek-dumm-zabardast-fm.jpg",
-		"pub": "04-09-2018"
-	},
-	{
-		"name": "radioBollyFM",
-		"name_h": "cmFkaW9Cb2xseUZN",
-		"url": "http://stream.radiobollyfm.in:8201/hd",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://cdn-profiles.tunein.com/s121492/images/logoq.png?t=636259",
-		"pub": "14-10-2018"
-	},
-	{
-		"name": "AIR Almora",
-		"name_h": "QUlSIEFsbW9yYQ==",
-		"url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio122/playlist.m3u8",
-		"samplerate": "",
-		"cat": "Hindi",
-		"image": "http://shortfilmsite.com/images/air.jpg",
-		"pub": "12-01-2020"
-	},
-	{
-		"name": "AIR Patna",
-		"name_h": "QUlSIFBhdG5h",
-		"url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio087/playlist.m3u8",
-		"samplerate": "",
-		"cat": "Hindi",
-		"image": "http://shortfilmsite.com/images/air.jpg",
-		"pub": "12-01-2020"
-	},
-	{
-		"name": "Bhojpuriya FM",
-		"name_h": "4KSt4KWL4KSc4KSq4KWB4KSw4KWAIOCkj+Ckq+Ckj+Ckrg==",
-		"url": "http://streaming.softnep.net:8143/;",
-		"samplerate": "11025",
-		"cat": "Hindi",
-		"image": "https://mytuner.global.ssl.fastly.net/media/tvos_radios/abfnv9bmgfkh.jpg",
-		"pub": "05-12-2018"
-
-	},
-	{
-		"name": "Mohammed Rafi Radio",
-		"name_h": "TW9oYW1tZWQgUmFmaSBSYWRpbw==",
-		"url": "http://stream.zenolive.com/161u376u2gruv",
-		"samplerate": "",
-		"cat": "Artist",
-		"pub": "08-01-2020",
-		"image": "http://shortfilmsite.com/images/mohammedrafiradio.jpg"
-
-	},
-	{
-		"name": "Kumar Sanu",
-		"name_h": "S3VtYXIgc2FudQ==",
-		"url": "http://stream.zenolive.com/602qmg5ts0quv",
-		"samplerate": "",
-		"cat": "Artist",
-		"pub": "08-01-2020",
-		"image": "http://shortfilmsite.com/images/kumarsanu.jpg"
-
-	},
-	{
-		"name": "Hindi Music Radio",
-		"name_h": "SGluZGkgTXVzaWMgUmFkaW8=",
-		"url": "http://stream.zenolive.com/8e9q38tg7zquv",
-		"samplerate": "",
-		"cat": "Hindi,bollywood",
-		"image": "http://shortfilmsite.com/images/hindimusicradio.jpg",
-		"pub": "08-01-2020"
-	},
-	{
-		"name": "Radio Junction",
-		"name_h": "UmFkaW8gSnVuY3Rpb24=",
-		"url": "http://85.25.185.202:8152/stream",
-		"samplerate": "",
-		"cat": "Hindi,bollywood",
-		"pub": "07-01-2020",
-		"image": "http://shortfilmsite.com/images/radiojunction.jpg"
-
-	},
-	{
-		"name": "Radio Dabang 105.3 Houston",
-		"name_h": "UmFkaW8gRGFiYW5nIDEwNS4zIEhvdXN0b24=",
-		"url": "http://ca6.rcast.net:8052/;stream",
-		"samplerate": "",
-		"cat": "Hindi,bollywood",
-		"pub": "07-01-2020",
-		"image": "http://shortfilmsite.com/images/radiodabang.jpg"
-
-	},
-	{
-		"name": "Radio Olive Club",
-		"name_h": "UmFkaW8gT2xpdmUgQ2x1Yg==",
-		"url": "http://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_OLIVE_CLUB_S04_SC",
-		"samplerate": "",
-		"cat": "Hindi,bollywood",
-		"pub": "05-01-2020",
-		"image": "http://shortfilmsite.com/images/radiooliveclub.jpg"
-
-	},
-	{
-		"name": "Radio Olive Hits",
-		"name_h": "UmFkaW8gT2xpdmUgSGl0cw==",
-		"url": "http://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_OLIVE_HITS_S02_SC",
-		"samplerate": "",
-		"cat": "Hindi,bollywood",
-		"pub": "05-01-2020",
-		"image": "http://shortfilmsite.com/images/radioolivehits.jpg"
-
-	},
-	{
-		"name": "Radio Olive 106.3",
-		"name_h": "UmFkaW8gT2xpdmUgMTA2LjM=",
-		"url": "http://playerservices.streamtheworld.com/api/livestream-redirect/OLIVE1063.mp3",
-		"samplerate": "",
-		"cat": "Hindi,bollywood",
-		"pub": "05-01-2020",
-		"image": "http://shortfilmsite.com/images/radioolive.jpg"
-
-	},
-	{
-		"name": "Abee radio",
-		"name_h": "QWJlZSByYWRpbw==",
-		"url": "https://abee.radioca.st/stream",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood",
-		"image": "pic/abeeradio.png",
-		"pub": "19-11-2019"
-	},
-	{
-		"name": "Bollywood Punjabi Radio ",
-		"name_h": "Qm9sbHl3b29kIFB1bmphYmkgUmFkaW8=",
-		"url": "http://node-18.zeno.fm/1k0y9f0cm0quv?rj-ttl=5&rj-tok=AAABboRo2dYAx9HyD1m-UZeG3w",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood",
-		"image": "pic/bollywood-punjabi-radio-logo.png",
-		"pub": "19-11-2019"
-	},
-	{
-		"name": "Radio Tarana  ",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCkpOCksOCkvuCkqOCkvg==",
-		"url": "http://peridot.streamguys.com:7150/Tarana.aac",
-		"samplerate": "",
-		"cat": "Hindi,web",
-		"image": "https://cdn.webrad.io/images/logos/radio-org-nz/tarana.png",
-		"pub": "09-09-2019"
-	},
-	{
-		"name": "Bhakti World - Shiva  ",
-		"name_h": "4KSt4KSV4KWN4KSk4KS/IOCkteCkv+CktuCljeCktSAtIOCktuCkv+CktQ==",
-		"url": "http://hot.out.airtime.pro:8000/hot_a",
-		"samplerate": "",
-		"cat": "Hindi,Devotional",
-		"image": "pic/shiva.png",
-		"pub": "27-08-2019"
-	},
-	{
-		"name": "Bhakti World - Hanuman  ",
-		"name_h": "4KSt4KSV4KWN4KSk4KS/IOCkteCkv+CktuCljeCktSAtIOCkueCkqOClgeCkruCkvuCkqA==",
-		"url": "http://2bhanuman.out.airtime.pro:8000/2bhanuman_a",
-		"samplerate": "",
-		"cat": "Hindi,Devotional",
-		"image": "pic/hanuman.jpg",
-		"pub": "27-08-2019"
-	},
-	{
-		"name": "Bhakti World - Ganesh  ",
-		"name_h": "4KSt4KSV4KWN4KSk4KS/IOCkteCkv+CktuCljeCktSAtIOCkl+Cko+Clh+Cktg==",
-		"url": "http://radio2bindia.out.airtime.pro:8000/radio2bindia_a",
-		"samplerate": "",
-		"cat": "Hindi,Devotional",
-		"image": "pic/ganesha.jpg",
-		"pub": "27-08-2019"
-	},
-	{
-		"name": "Bhakti World  ",
-		"name_h": "4KSt4KSV4KWN4KSk4KS/IOCknOCkl+CkpA==",
-		"url": "http://ibadat.out.airtime.pro:8000/ibadat_a",
-		"samplerate": "",
-		"cat": "Hindi,Devotional",
-		"image": "https://cdn.onlineradiobox.com/img/logo/8/79898.v1.png",
-		"pub": "27-08-2019"
-	},
-	{
-		"name": "Australian Indian Radio",
-		"name_h": "4KSR4KS44KWN4KSf4KWN4KSw4KWH4KSy4KS/4KSv4KS+4KSIIOCkreCkvuCksOCkpOClgOCkryDgpLDgpYfgpKHgpL/gpK/gpYs=",
-		"url": "http://webcast.indianradio.net.au:8000/;",
-		"samplerate": "",
-		"cat": "Web,Hindi",
-		"pub": "23-04-2019",
-		"image": "https://i1.sndcdn.com/avatars-000246714889-8qel5x-t500x500.jpg"
-
-	},
-	{
-		"name": "Easy 96",
-		"name_h": "4KSG4KS44KS+4KSoIDk2",
-		"url": "http://ice8.securenetsystems.net/EASY96",
-		"samplerate": "",
-		"cat": "Web,Hindi",
-		"pub": "20-04-2019",
-		"image": "https://www.liveonlineradio.net/wp-content/uploads/2010/11/easy96.jpg"
-
-	},
-	{
-		"name": "iWiFM",
-		"name_h": "aVdpRk0=",
-		"url": "http://s2.myradiostream.com:29270/;",
-		"samplerate": "",
-		"image": "https://cdn.onlineradiobox.com/img/logo/3/29303.png",
-		"pub": "16-02-2019"
-	},
-	{
-		"name": "Radio Mastana",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCkruCkuOCljeCkpOCkvuCkqOCkvg==",
-		"url": "http://radiomastanaaustralia.serverroom.net:9170/;stream.mp3",
-		"samplerate": "",
-		"pub": "21-01-2019",
-		"cat": "Web,Hindi",
-		"image": "pic/radiomastana.jpg"
-
-	},
-	{
-		"name": "JSR Radio",
-		"name_h": "4KSc4KWH4KSP4KS44KSG4KSwIOCksOClh+CkoeCkv+Ckr+Cliw==",
-		"url": "http://198.7.59.28:8078/stream/1/",
-		"samplerate": "",
-		"pub": "17-01-2019",
-		"cat": "Web,Hindi",
-		"image": "pic/RadioJSR.png"
-
-	},
-	{
-		"name": "Tune India Radio",
-		"name_h": "4KSf4KWN4KSv4KWC4KSoIOCkh+CkguCkoeCkv+Ckr+CkviDgpLDgpYfgpKHgpL/gpK/gpYs=",
-		"url": "https://s2.radio.co/se5e166e2f/listen",
-		"samplerate": "",
-		"pub": "17-01-2019",
-		"cat": "Web,Hindi",
-		"image": "https://mytuner.global.ssl.fastly.net/media/tvos_radios/pdLYxmgsuN.png"
-
-	},
-	{
-		"name": "Radio Teentaal FM",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIDMg4KSk4KS+4KSyIOCkj+Ckq+Ckj+Ckrg==",
-		"url": "http://s1.voscast.com:9484/;stream.mp3",
-		"samplerate": "",
-		"cat": "Hindi",
-		"image": "pic/radioteental.jpg"
-
-	},
-	{
-		"name": "Desi Dance",
-		"name_h": "4KSm4KWH4KS44KWAIOCkqOClg+CkpOCljeCkrw==",
-		"url": "http://usa6.fastcast4u.com:5029/stream",
-		"samplerate": "44100",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "http://static.radio.net/images/broadcasts/a6/0b/32594/c175.png",
-		"pub": "02-12-2018"
-	},
-	{
-		"name": "2B! Radio Sangam Shri Ram",
-		"name_h": "MiDgpKzgpYAhIOCksOClh+CkoeCkv+Ckr+CliyDgpLjgpILgpJfgpK4g4KS24KWN4KSw4KWAIOCksOCkvuCkrg==",
-		"url": "http://dard.out.airtime.pro:8000/dard_a",
-		"samplerate": "",
-		"cat": "Hindi,Devotional",
-		"image": "pic/shreeram.png",
-		"pub": "19-10-2018"
-	},
-	{
-		"name": "2B! Radio Sangam Shiva",
-		"name_h": "MiDgpKzgpYAhIOCksOClh+CkoeCkv+Ckr+CliyDgpLjgpILgpJfgpK4g4KS24KS/4KS1",
-		"url": "http://hot.out.airtime.pro:8000/hot_a",
-		"samplerate": "",
-		"cat": "Hindi,Devotional",
-		"image": "pic/shivame.png",
-		"pub": "19-10-2018"
-	},
-	{
-		"name": "2B! Radio Sangam Krishna",
-		"name_h": "MiDgpKzgpYAhIOCksOClh+CkoeCkv+Ckr+CliyDgpLjgpILgpJfgpK4g4KSV4KWD4KS34KWN4KSj",
-		"url": "http://millenniumhits.out.airtime.pro:8000/millenniumhits_a",
-		"samplerate": "",
-		"cat": "Hindi,Devotional",
-		"image": "pic/krishna.png",
-		"pub": "19-10-2018"
-	},
-	{
-		"name": "2B! Radio Sangam Guruvar",
-		"name_h": "MiDgpKzgpYAhIOCksOClh+CkoeCkv+Ckr+CliyDgpLjgpILgpJfgpK4g4KSX4KWB4KSw4KWB4KS14KS+4KSw",
-		"url": "http://iskon2b.out.airtime.pro:8000/iskon2b_a",
-		"samplerate": "",
-		"cat": "Hindi,Devotional",
-		"image": "pic/gurun.png",
-		"pub": "19-10-2018"
-	},
-	{
-		"name": "2B! Radio Sangam Ganesha",
-		"name_h": "MiDgpKzgpYAhIOCksOClh+CkoeCkv+Ckr+CliyDgpLjgpILgpJfgpK4g4KSX4KSj4KWH4KS2",
-		"url": "http://radio2bindia.out.airtime.pro:8000/radio2bindia_a",
-		"samplerate": "",
-		"cat": "Hindi,Devotional",
-		"image": "pic/ganesh.png",
-		"pub": "19-10-2018"
-	},
-
-	{
-		"name": "Hindi International",
-		"name_h": "4KS54KS/4KSC4KSm4KWAIOCkh+CkguCkn+CksOCkqOClh+CktuCkqOCksg==",
-		"url": "http://radio.bongonet.net:8012/rhi",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "http://static.radio.net/images/broadcasts/62/d4/111184/1/c175.png",
-		"pub": "07-09-2018"
-	},
-	{
-		"name": "CINA 1650 AM",
-		"name_h": "4KS44KWA4KSG4KSI4KSP4KSo4KSPIDE2NTAg4KSP4KSP4KSu",
-		"url": "http://ice8.securenetsystems.net/CINA?&playSessionID=38D1C936-C443-7619-6C4477E916F7CC6B",
-		"samplerate": "44100",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "pic/cina.jpg",
-		"pub": "10-10-2018"
-	},
-	{
-		"name": "Caprice Radio Classical",
-		"name_h": "Q2FwcmljZSDgpLDgpYfgpKHgpL/gpK/gpYsg4KS24KS+4KS44KWN4KSk4KWN4KSw4KWA4KSv",
-		"url": "http://79.111.14.76:9021/",
-		"samplerate": "44100",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://us0-cdn.onlineradiobox.com/img/logo/5/62055.v13.png",
-		"pub": "07-10-2018"
-	},
-	{
-		"name": "Hum Safar",
-		"name_h": "4KS54KSuIOCkuOCkq+CkvuCksA==",
-		"url": "http://ice2.securenetsystems.net/HUMSAFAR",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood",
-		"image": "pic/hum.jpg",
-		"pub": "06-10-2018"
-	},
-	{
-		"name": "Radio central",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCkleClh+CkguCkpuCljeCksOClgOCkrw==",
-		"url": "https://casper.radioca.st/stream",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://www.radio.net/images/broadcasts/50/31/12478/1/c300.png",
-		"pub": "29-09-2018"
-	},
-	{
-		"name": "Awaz FM",
-		"name_h": "QXdheiDgpI/gpKvgpI/gpK4=",
-		"url": "http://icecast.commedia.org.uk:8000/awaz.mp3",
-		"samplerate": "11025",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "pic/awz.jpg",
-		"pub": "27-09-2018"
-	},
-	{
-		"name": "Sabras Radio",
-		"name_h": "4KS44KSs4KSw4KS+IOCksOClh+CkoeCkv+Ckr+Cliw==",
-		"url": "http://radio.canstream.co.uk:8025/live.mp3",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "https://mm.aiircdn.com/413/5a71879c53ec1.jpg",
-		"pub": "15-09-2018"
-	},
-	{
-		"name": "2B Radio Love",
-		"name_h": "MiDgpKzgpYAg4KSw4KWH4KSh4KS/4KSv4KWLIOCksuCktQ==",
-		"url": "http://ibadat.out.airtime.pro:8000/ibadat_b",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Devotional",
-		"image": "pic/2b.png",
-		"pub": "15-09-2018"
-	},
-	{
-		"name": "Spice FM",
-		"name_h": "4KS44KWN4KSq4KS+4KSH4KS4IOCkj+Ckq+Ckj+Ckrg==",
-		"url": "http://philae.shoutca.st:8212/stream",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood",
-		"image": "https://cdn-radiotime-logos.tunein.com/s116331q.png",
-		"pub": "14-09-2018"
-	},
-	{
-		"name": "Radio Ristey",
-		"name_h": "4KSw4KWH4KSh4KS/4KSv4KWLIOCksOCkv+CktuCljeCkpOClhw==",
-		"url": "http://cast5.servcast.net:8048/;stream.mp3",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood",
-		"image": "pic/ristey.jpg",
-		"pub": "14-09-2018"
-	},
-	{
-		"name": "Hum FM",
-		"name_h": "4KS54KSuIOCkj+Ckq+Ckj+Ckrg==",
-		"url": "http://ice10.securenetsystems.net/HUMFM?&playSessionID=CC1A4123-9A56-75AA-610EA26267D92BEF",
-		"samplerate": "44100",
-		"cat": "Hindi,Bollywood",
-		"image": "https://mytuner.global.ssl.fastly.net/media/tvos_radios/CjM6uS59tH.png",
-		"pub": "14-08-2018"
-	},
-	{
-		"name": "Madhuban Radio",
-		"name_h": "4KSu4KSn4KWB4KSs4KSoIOCksOClh+CkoeCkv+Ckr+Cliw==",
-		"url": "http://icecast.bkwsu.eu/radiomadhuban.ogg",
-		"samplerate": "",
-		"cat": "Hindi,Bollywood,Web",
-		"image": "pic/madhuban.jpg"
-	},
-	{
-		"name": "Bombay Beats 1 FM",
-		"name_h": "4KSs4KWJ4KSu4KWN4KSs4KWHIDEg4KSP4KSr4KSP4KSuIOCkrOClgOCkn+CljeCkuA==",
-		"url": "http://sc-bb.1.fm:8017/",
-		"samplerate": "",
-		"image": "https://mytuner.global.ssl.fastly.net/media/tvos_radios/3EEDvrC5cF.png"
-
-	},
-	{
-		"name": "Taal Radio FM",
-		"name_h": "4KSk4KS+4KSyIOCksOClh+CkoeCkv+Ckr+CliyDgpI/gpKvgpI/gpK4=",
-		"url": "http://radio.punjabrocks.com:9988/stream/1/",
-		"samplerate": "",
-		"image": "https://cdn.webrad.io/images/logos/onlineradios-in/taal-hindi.png"
-
-	},
-	{
-		"name": "Lyca Radio Fm",
-		"name_h": "4KSy4KS+4KSH4KSV4KS+IOCksOClh+CkoeCkv+Ckr+CliyDgpI/gpKvgpI/gpK4=",
-		"url": "http://tx.sharp-stream.com/http_live.php?i=1458.mp3",
-		"samplerate": "",
-		"image": "pic/lyca.jpg"
-
-	},
-	{
-		"name": "Luminous Radio - Hindi",
-		"name_h": "4KSa4KSu4KSV4KSm4KS+4KSwIOCksOClh+CkoeCkv+Ckr+CliyAtIOCkueCkv+CkguCkpuClgA==",
-		"url": "http://192.111.140.6:8601/stream",
-		"samplerate": "44100",
-		"image": "https://cdn.onlineradiobox.com/img/logo/2/4002.v1.png",
-		"pub": "05-12-2018"
-
-	}
-
-
-
+    {
+        "logo": "https://tamilfmradios.com/images/mirchi1024.webp",
+        "name": "Mirchi 1024",
+        "url": "http://51.255.235.165:5476/;stream.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://tamilfmradios.com/images/radiomirchi.webp",
+        "name": "Mirchi USA NJ",
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/NJS_HIN_ESTAAC.m3u8",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://tamilfmradios.com/images/mirchifmfiji.webp",
+        "name": "Mirchi Fiji",
+        "url": "https://icecast1.sere.plus/MirchiFiji",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://tamilfmradios.com/images/fm-rainbow.webp",
+        "name": "Delhi FM Rainbow",
+        "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio004/hlspbaudio004_Auto.m3u8",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiomirchi.webp",
+        "name": "Mirchi USA NY",
+        "url": "https://listen.openstream.co/4603/audio",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiomirchi.webp",
+        "name": "Mirchi Dubai",
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/DUB_HIN_GSTAAC.m3u8",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiomirchi.webp",
+        "name": "Mirchi Bahrain",
+        "url": "https://listen.openstream.co/5711/audio",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiomirchi.webp",
+        "name": "Mirchi QATAR",
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/QAT_HIN_GSTAAC.m3u8",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/bigfm12.webp",
+        "name": "Big FM",
+        "url": "https://funasia.streamguys1.com/live4",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/suno877fm.webp",
+        "name": "Suno 87.7 FM",
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R4994213_SC",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/kadakfm.webp",
+        "name": "Kadak FM",
+        "url": "https://admn-radio-cdn-lb.starzplayarabia.com/out/v1/admn_radio_enc/kadak/kadak_hls_nd/index_kadakfm_audio_enc_ara.m3u8",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiorangrez.webp",
+        "name": "Radio Rangrez",
+        "url": "https://das-edge16-live365-dal02.cdnstream.com/a37825",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://tamilfmradios.com/images/desichairadio.webp",
+        "name": "Desi Chai Radio",
+        "url": "https://uksoutha.streaming.broadcast.radio/desichairadio",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://tamilfmradios.com/images/radiomastisg.jpg",
+        "name": "Radio Masti Singapore",
+        "url": "https://streamasiahlscdn.atc-labs.com/radiosgmasti.m3u8",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiospiceau.webp",
+        "name": "Radio spice AU",
+        "url": "http://stream.lava.net.au/au_wa_878fm_radiospice",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/ohoradiobharat.webp",
+        "name": "Oho Radio Bharat",
+        "url": "http://mehramedia.com:9308/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/funasiaradio.webp",
+        "name": "Fun Asia 104.9",
+        "url": "https://funasia.streamguys1.com/noads-live-1",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radioolive.webp",
+        "name": "Radio Olive 106.3",
+        "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/OLIVE1063.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/hummfm.webp",
+        "name": "Humm FM 106.2 NZ",
+        "url": "https://mediaworks.streamguys1.com/humm_net/playlist.m3u8",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/hitsfm.webp",
+        "name": "Hits FM 91.2",
+        "url": "https://usa15.fastcast4u.com/proxy/hitsfm912?mp=/1",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/hinditarangradio.webp",
+        "name": "HIndi Tarang Radio",
+        "url": "https://a1.asurahosting.com/hls/hindi_tarang/live.m3u8",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/eastfmkenya.webp",
+        "name": "East FM",
+        "url": "https://eastfm-atunwadigital.streamguys1.com/eastfm",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/bolly923fm.webp",
+        "name": "Bolly 92.3 FM",
+        "url": "http://www.streamcontrol.net:12010/;",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/mohabbatradio.webp",
+        "name": "Mohabbat Radio",
+        "url": "http://sp14.instainternet.com:8272/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/intense1029.webp",
+        "name": "Intense 102.9",
+        "url": "http://ice6.securenetsystems.net/INTRADIO?type=.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/linkfm.webp",
+        "name": "Link FM",
+        "url": "https://cast4.asurahosting.com/proxy/linkfmp1/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/awaz107.webp",
+        "name": "Awaz FM 107.2",
+        "url": "http://uksoutha.streaming.broadcast.radio/awazfm",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/ugalaradio.webp",
+        "name": "Ujala Radio",
+        "url": "http://stream.ujala.nl/ujala",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radio-nyra.webp",
+        "name": "Radio Nyra Raleigh",
+        "url": "https://streams.radio.co/s8d06d0298/listen",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/livefm1072.webp",
+        "name": "Live FM 107.2 BH",
+        "url": "https://stream.aiir.com/dbv0rxpwp6ytv",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/technofm.webp",
+        "name": "Techno Friends FM",
+        "url": "https://a1.asurahosting.com/listen/techno_with_friends_/radio.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/rz1170.webp",
+        "name": "Radio Zindagi 1170 AM",
+        "url": "https://us9.maindigitalstream.com/ssl/RadioZindagi",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/boxfm.webp",
+        "name": "Box FM",
+        "url": "https://streamasiahlscdn.atc-labs.com/boxfm.m3u8",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/ebcradio.webp",
+        "name": "EBC Radio WWTR 1170 AM",
+        "url": "http://ice7.securenetsystems.net/WWTR",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/masalaradio.webp",
+        "name": "Masala Radio",
+        "url": "https://s3.voscast.com:10201/stream.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/oyeindianew.webp",
+        "name": "Oye India",
+        "url": "http://janus.shoutca.st:8060/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiofaza.webp",
+        "name": "Radio Faza",
+        "url": "http://209.97.134.54:8000/radiofaza",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiochaska.webp",
+        "name": "Radio Chaska Oman",
+        "url": "https://qurum.ddns.net:8000/radio.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/sabrasradio.webp",
+        "name": "Sabras Radio",
+        "url": "http://radio.canstream.co.uk:8025/live.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/walktalkradio.webp",
+        "name": "Walk Talk Radio",
+        "url": "http://streamasiacdn.atc-labs.com/walktalkradio.aac",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/taalfm.webp",
+        "name": "Taal FM",
+        "url": "https://radio.mbconline.xyz/hls/tallfm.m3u8",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/lycaradio.webp",
+        "name": "Lyca Radio London",
+        "url": "http://ads-direct.sharp-stream.com/1458.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/lycaman.webp",
+        "name": "Lyca Radio Manchester",
+        "url": "https://listen-lycaradio.sharp-stream.com/802_asian_sound_radio_192_mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/lycalei.webp",
+        "name": "Lyca Radio Leicester",
+        "url": "https://listen-lycaradio.sharp-stream.com/831_lyca_radio_leicester_192_mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/spicefmuk.webp",
+        "name": "Spice 98.8 FM UK",
+        "url": "http://spice988fm.radioca.st/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/vibefm1058.webp",
+        "name": "Vibe FM 105.4",
+        "url": "https://radio.vibe1054.com/vfm",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/apna990am.webp",
+        "name": "Apna 99 AM",
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_236_SC",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/apniawaz.webp",
+        "name": "Apni Awaz",
+        "url": "https://cupcake.citrus3.com:8274/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/asianstarfm.webp",
+        "name": "Asian Star 101.6 FM",
+        "url": "http://icecast.commedia.org.uk:8000/asianstar.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/slbcasia.webp",
+        "name": "SLBC Asia Hindi",
+        "url": "http://220.247.227.6:8000/Asiastream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/cmrhindihdradio.webp",
+        "name": "CMR HD Hindi",
+        "url": "https://radio.cmr24.fm/CMR/Desi_Music/icecast.audio",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/cmrfm.webp",
+        "name": "CMR FM",
+        "url": "https://radio.cmr24.fm/CMR/CMR/icecast.audio",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/meraradio.webp",
+        "name": "Mera Radio",
+        "url": "https://tune.tunzilla.com/http://s2.radio.co/s8c6000217/listen",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://tamilfmradios.com/images/radiogarammasala1.webp",
+        "name": "Garam Masala",
+        "url": "https://broadcast.shoutcheap.com/proxy/radiogar/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/vahonfm.webp",
+        "name": "Vahon FM",
+        "url": "http://onlineradio.websoftitnepal.com/8030/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/rzse.webp",
+        "name": "Radio Zindagi Seattle",
+        "url": "http://us9.streamingpulse.com:7520/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiospicefm.webp",
+        "name": "Radio Spice FM",
+        "url": "https://listen.radioking.com/radio/708806/stream/774323",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://tamilfmradios.com/images/radiodhishum.webp",
+        "name": "Radio Dhishum",
+        "url": "https://das-edge63-live365-dal03.cdnstream.com/a85723?player_id=streema",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/bestfm.webp",
+        "name": "Best FM",
+        "url": "https://radio.mbconline.xyz/hls/bestfm.m3u8",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/bollywoodmuziq.webp",
+        "name": "Bollywood Muziq",
+        "url": "https://stream.zeno.fm/uy91e749fv8uv",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/lyca1458.webp",
+        "name": "Lyca 1458",
+        "url": "https://listen-lycaradio.sharp-stream.com/1458.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/frequenceindia.webp",
+        "name": "Frequence India Radio",
+        "url": "https://listen.radioking.com/radio/640183/stream/703171",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/apnaradiony.webp",
+        "name": "Apna Radio NY",
+        "url": "https://ec3.yesstreaming.net:1675/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/spiceradio1200am.webp",
+        "name": "Spice Radio 1200 AM",
+        "url": "http://134.209.0.236:8000/CJRJ",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/seattledesiradio.webp",
+        "name": "Seattle Desi Radio",
+        "url": "https://das-edge17-live365-dal02.cdnstream.com/a45587",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/rimjhimradio.webp",
+        "name": "Rim Jhim Radio",
+        "url": "http://134.209.0.236:8000/RIMJ2",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/asianfeverfm.webp",
+        "name": "Fever FM 107.3",
+        "url": "http://radio.canstream.co.uk:8115/live.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/asiancommunityfm.webp",
+        "name": "Asian Community FM",
+        "url": "https://mystation.micast.media/radio/8090/radio.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/bbcasiannetwork.webp",
+        "name": "BBC Asian Network",
+        "url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/cfs/bbc_asian_network.m3u8",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/humfm103.webp",
+        "name": "Humm FM 103.5",
+        "url": "http://ice10.securenetsystems.net/HUMFM",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radioplusindiz.webp",
+        "name": "Radio Plus Indiz",
+        "url": "http://streamer.radio.co/sed5c5a375/listen",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiotarana.webp",
+        "name": "Radio Tarana",
+        "url": "http://peridot.streamguys.com:7150/TaranaVHQ.aac",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/tuneindiaradio.webp",
+        "name": "Tune India",
+        "url": "http://s2.radio.co/se5e166e2f/listen",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiobiryani.webp",
+        "name": "Radio Biryani",
+        "url": "https://worldradio.online/proxy/?q=http://streamer.radio.co/s54bfcfe74/listen",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/bharatfmnew.webp",
+        "name": "Bharat FM",
+        "url": "http://s2.radio.co/s44bb88930/listen",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/sangeetradio.webp",
+        "name": "Sangeet Radio",
+        "url": "https://ice8.securenetsystems.net/SGTRADIO",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/brisvaani1.webp",
+        "name": "Brisvaani 1701 AM",
+        "url": "http://217.182.133.224:8980/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/australianindianradio.webp",
+        "name": "Australian Hindi FM",
+        "url": "https://samcloud.spacial.com/api/listen?sid=140393&m=sc&rid=297555&t=ssl",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/indianlinkradio1.webp",
+        "name": "Indian Link Radio",
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/INDIANLINKAAC.aac",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radionavtarangaustralia.webp",
+        "name": "Navtarang Australia",
+        "url": "http://radionavtarang.serverroom.us:7308/;stream.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/eksitararadio.webp",
+        "name": "Radio Ek Sitara",
+        "url": "http://eksitara-radiohosting2.radioca.st/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiopehchaannew.webp",
+        "name": "Radio Pehchaan",
+        "url": "http://mscp3.live-streams.nl:8050/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiomasti.webp",
+        "name": "Radio Masti AU",
+        "url": "http://162.244.80.118:9460/;stream.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/rzto.webp",
+        "name": "Radio Zindagi Toronto",
+        "url": "http://us9.streamingpulse.com:7524/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/rz540.webp",
+        "name": "Radio Zindagi 540 AM",
+        "url": "http://us9.streamingpulse.com:7417/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://tamilfmradios.com/images/rzch.webp",
+        "name": "Radio Zindagi Chicago",
+        "url": "http://us9.streamingpulse.com:7349/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiorasonic.webp",
+        "name": "Radio Rasonic",
+        "url": "http://108.59.9.147:8136/;",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/asiansoundradio.webp",
+        "name": "Asian Sound Radio",
+        "url": "https://listen-nation.sharp-stream.com/802_asian_sound_radio_192_mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/oyeradioau.webp",
+        "name": "Oye Radio",
+        "url": "https://stream3.themediasite.co.uk:8070/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiocaravan.webp",
+        "name": "Radio Caravan KTCG HD3",
+        "url": "https://streamlky.alsolnet.com/radiocaravanaudio",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiocaravan.webp",
+        "name": "Radio Caravan KTCG HD2",
+        "url": "http://stream.voxx.pro/radio/8310/radio.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/intamixxradio.webp",
+        "name": "Intamixx Radio",
+        "url": "https://intamixx.no-ip.com:8002/;",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/chin919.webp",
+        "name": "CHIN 91.9 FM",
+        "url": "http://ice24.securenetsystems.net/CHINFM1",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/asianradiolive.webp",
+        "name": "Asian Radio Live",
+        "url": "https://cast6.asurahosting.com/proxy/asianrad/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radioawaaznlnew.webp",
+        "name": "Radio Awaaz",
+        "url": "http://mediaserv38.live-streams.nl:8039/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/asianmusicradio.webp",
+        "name": "Asian Music Radio",
+        "url": "http://s7.citrus3.com:8288/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/sunrisefm.webp",
+        "name": "Sunrise FM NL",
+        "url": "http://stream.sunrisefm.nl:9600/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/hindvani.webp",
+        "name": "Hindvani",
+        "url": "https://edge.iono.fm/xice/129_high.aac",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/nusoundradio.webp",
+        "name": "NUSound Radio 92 FM",
+        "url": "https://radio.canstream.co.uk:8158/live.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiodhoom.webp",
+        "name": "Radio Dhoom USA 1150 AM",
+        "url": "http://ca7.rcast.net:8018/;stream.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiosargam.webp",
+        "name": "Radio Sargam",
+        "url": "https://stream.rcs.revma.com/8a38ru8a303vv",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radioapna.webp",
+        "name": "Radio Apna",
+        "url": "http://ca.rcast.net:8048/;",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiosangamuk.webp",
+        "name": "Radio Sangam UK",
+        "url": "http://streaming.radio.co/s58948a3f0/listen",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiosajawaat.webp",
+        "name": "Radio Sajawaat",
+        "url": "https://usa3.fastcast4u.com/proxy/radiosajawat?mp=/1",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiosangam.webp",
+        "name": "Radio Sangam NL",
+        "url": "http://mediaserv68.live-streams.nl:8067/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/sitarafm.webp",
+        "name": "Sitara FM",
+        "url": "https://server6.radio-streams.net:18048/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://tamilfmradios.com/images/radionagma.webp",
+        "name": "Radio Nagma",
+        "url": "https://e20.yesstreaming.net:8135/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/ntnradio.webp",
+        "name": "NTN Radio",
+        "url": "http://auds1.intacs.com/ntnradio",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/amburradio.webp",
+        "name": "Ambur Radio",
+        "url": "http://37.59.40.90:8388/;",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/nayaandaz.webp",
+        "name": "Naya Andaz Radio",
+        "url": "http://radionayaandaz.out.airtime.pro:8000/radionayaandaz_a",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/aakashvani.webp",
+        "name": "Aakashvani 106.5 FM",
+        "url": "https://streams.radiomast.io/3ccc1156-fcf8-4ba7-9a0c-28e3a465e1ae",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radioguyana.webp",
+        "name": "Radio Guyana HD",
+        "url": "https://a6.asurahosting.com:7940/radio.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radioguyanainc.webp",
+        "name": "Radio Guyana INC",
+        "url": "https://stream.radio.co/s9668e2ab5/listen",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/lotusfm.webp",
+        "name": "Lotus FM",
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOTUSFMAAC.aac",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/922eastwave.webp",
+        "name": "92.2 Eastwave Radio",
+        "url": "http://109.169.15.21:4795/;",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radio90fm.webp",
+        "name": "Radio 90.5 FM",
+        "url": "https://ice42.securenetsystems.net/CR90?type=.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/eavafm.webp",
+        "name": "Eava FM",
+        "url": "http://live.canstream.co.uk:8000/eavafm.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/sangeetfm.webp",
+        "name": "Sangeet FM Spain",
+        "url": "https://streams.radiomast.io/22e2c991-fc0c-4242-8cba-0a64d0aea809",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radioazad.webp",
+        "name": "Radio Azad US",
+        "url": "https://usa2.fastcast4u.com/proxy/jgivvimk?mp=/1?ver=832529",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radioafsana1.webp",
+        "name": "Radio Afsana",
+        "url": "http://us9.streamingpulse.com:7058/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/shuddhdesiradio.webp",
+        "name": "Shuddh desi Radio",
+        "url": "https://streamer.radio.co/se30891e37/low",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiomastana.webp",
+        "name": "Radio Mastana",
+        "url": "http://radiomastanaaustralia.serverroom.net:9170/;",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radioaapkiawaaz.webp",
+        "name": "Radio Aap ki Awaaz",
+        "url": "https://streaming05.liveboxstream.uk/proxy/akram?mp=/stream//?type=http",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/suvidharadio.webp",
+        "name": "Suvidha Radio",
+        "url": "http://79.143.187.96:8053/live",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/isharafm.webp",
+        "name": "Ishara FM",
+        "url": "https://a8.asurahosting.com/radio/7030/radio.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/urduradio.webp",
+        "name": "Urdu Radio",
+        "url": "https://live.kwikmotion.com/qmcurduradiolive/urduradio/playlist.m3u8",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiojaras.webp",
+        "name": "Radio Jaras",
+        "url": "https://s5.voscast.com:9799/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/shabnamradio.webp",
+        "name": "Shabnam Radio",
+        "url": "http://stream.radiojar.com/2wkgztwd74zuv",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/enfxradio.webp",
+        "name": "ENFX Radio",
+        "url": "https://enfxradio.radioca.st/;",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiorapar.webp",
+        "name": "Radio Rapar RP 91.3 FM",
+        "url": "http://audio-edge-es6pf.mia.g.radiomast.io/d7e8093b-6a7e-4442-a096-37f259cb7092",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/103fm.webp",
+        "name": "103 FM",
+        "url": "https://s4.myradiostream.com/:14348/;",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiofiji2.webp",
+        "name": "Radio Fiji 2",
+        "url": "https://icecast1.sere.plus/RFTwo",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radionavtarang.webp",
+        "name": "Navtarang FIJI",
+        "url": "https://stream.rcs.revma.com/5f56gd8a303vv",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/bcbradio.webp",
+        "name": "BCB Radio",
+        "url": "https://stream1.bcbradio.co.uk:8443/live128k.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/sunriseradio.webp",
+        "name": "Sunrise Radio London",
+        "url": "http://direct.sharp-stream.com/sunriseradio.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/sunriseradiobradford.webp",
+        "name": "Sunrise Radio Bradford",
+        "url": "https://stream1.themediasite.co.uk/8070/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/indeldhwani.webp",
+        "name": "Indel Dhwani",
+        "url": "http://103.38.14.134:8003/live",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/awaazfm.webp",
+        "name": "Awaaz FM",
+        "url": "http://198.7.59.28:10006/;",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/amorfm.webp",
+        "name": "Amor FM",
+        "url": "http://media155.streampartner.nl:8012/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiocentral.webp",
+        "name": "Radio Central",
+        "url": "http://138.201.52.248:8459/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiomasala.webp",
+        "name": "Radio Masala",
+        "url": "http://akalmultimedia.net:8000/GDNSLDH",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiobakwas.webp",
+        "name": "Radio Bakwas",
+        "url": "https://stream.zeno.fm/9htu0k0vsuquv",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/unity101.webp",
+        "name": "Unity 101 Radio",
+        "url": "http://live.canstream.co.uk:8000/unity24.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/hawamahalradio.webp",
+        "name": "Hawamahal Radio",
+        "url": "https://stream.zeno.fm/zzv69u7sz1zuv",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/alivefm.webp",
+        "name": "Alive 90.5 FM",
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/2CCRAAC.aac",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/cvfmradio.webp",
+        "name": "CVFM Radio",
+        "url": "http://lyra.shoutca.st:8564/;",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/radiobulamasti.webp",
+        "name": "Radio Bula Masti",
+        "url": "https://c23.radioboss.fm:8076/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/cinaradio.webp",
+        "name": "Cina Radio 1650 AM",
+        "url": "https://ice8.securenetsystems.net/CINA",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/tajfm.webp",
+        "name": "Taj FM",
+        "url": "https://ice66.securenetsystems.net/TAJ?type=.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/fusionliferadio.webp",
+        "name": "Fusion Life Radio",
+        "url": "http://c28.radioboss.fm:8046/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/wivrradio.webp",
+        "name": "West Indian Vibes Radio",
+        "url": "https://s6.citrus3.com:8396/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/dhantalradio.webp",
+        "name": "Dhantal Radio",
+        "url": "http://dhantalradio.ca:8000/;",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/potpourriradio.webp",
+        "name": "Pot Pourri Radio",
+        "url": "http://ice3.securenetsystems.net/PPOURRI?type=.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://tamilfmradios.com/images/winradio.webp",
+        "name": "Win Radio 101",
+        "url": "http://stream.radio.co/s9f46a9bb1/listen",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://static.mytuner.mobi/media/radios-150px/053/mixify.03b7db7a.png",
+        "name": "Mixify Radio",
+        "url": "https://server.mixify.in/listen/listen/radio.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://tamilfmradios.com/images/radioraagini.webp",
+        "name": "Radio Ragini",
+        "url": "http://malta2044.startdedicated.com:8090/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://liveradios.in/wp-content/uploads/ratnagiri-fresh-fm.jpg",
+        "name": "Ratnagiri Fresh FM",
+        "url": "https://stream-026.zeno.fm/rxq8uv39c8zuv",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://onlineradiofm.in/assets/image/radio/180/radioaashiqanaa.png",
+        "name": "Aashiqanaa",
+        "url": "https://mars.streamerr.co/8154/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://onlineradiofm.in/assets/image/radio/180/rimjhim.png",
+        "name": "Radio Rimjhim",
+        "url": "https://streamasiacdn.atc-labs.com/radiorimjhim.aac",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://hindiradioapp.com/images/bollywooddance.webp",
+        "name": "Bollywood dance",
+        "url": "http://drive.uber.radio/uber/bollywooddance/icecast.audio",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://hindiradioapp.com/images/bollywoodworkout.webp",
+        "name": "Workout Radio",
+        "url": "https://drive.uber.radio/uber/sportifybollywood/icecast.audio",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://hindiradioapp.com/images/bollywood90s.webp",
+        "name": "Bollywood 90s",
+        "url": "http://stream.zeno.fm/fdgs82xkzhhvv",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://hindiradioapp.com/images/90soldhitsh.webp",
+        "name": "Bollywood 90s Romantic",
+        "url": "http://158.69.254.140:8098/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://cdn.onlineradiobox.com/img/l/4/3924.v3.png",
+        "name": "Radio Srinagar",
+        "url": "http://streaming01.x-6.nl:8000/;",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://onlineradiofm.in/assets/image/radio/180/radio-hayarani.png",
+        "name": "Radio Haryanvi",
+        "url": "http://weareharyanvi.com:8000/listen",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://static.mytuner.mobi/media/tvos_radios/330/indifun-radio.94bbf3e2.png",
+        "name": "IndiFun FM",
+        "url": "http://indifun.net:7000/;",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://hindiradioapp.com/images/radiofmbollywood.jpg",
+        "name": "Radio FM Bollywood",
+        "url": "https://s3.radio.co/s2f19d44d0/listen",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://hindiradioapp.com/images/neka.jpg",
+        "name": "Neha Kakkar",
+        "url": "http://drive.uber.radio/uber/bollywoodneharkakkar/icecast.audio",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://liveradios.in/wp-content/uploads/radiobadal.jpg",
+        "name": "Radio Badal",
+        "url": "https://stream-27.zeno.fm/nhrtcxg09u8uv",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://radio-in.com/wp-content/uploads/2025/02/Untitled-2-ezgif.com-optijpeg-2-1-330x330.jpg",
+        "name": "Radio Gaane Purane",
+        "url": "https://node-19.zeno.fm/6n6ewddtad0uv",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://hindiradioapp.com/images/hindigold.jpg",
+        "name": "Hindi Gold Radio",
+        "url": "http://azuracast.vibesounds.in:8010/radio.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://hindiradioapp.com/images/radionamkin.jpg",
+        "name": "Radio Namkin",
+        "url": "http://malta2044.startdedicated.com:8888/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://i1.sndcdn.com/artworks-000028560363-e4h5bw-t500x500.jpg",
+        "name": "Sunidhi chauhan",
+        "url": "https://drive.uber.radio/uber/bollywoodsunidhichauhan/icecast.audio",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://images.8tracks.com/cover/i/000/495/332/honey-singh-2436.jpg",
+        "name": "Honey Singh",
+        "url": "https://drive.uber.radio/uber/bollywoodyoyohoneysingh/icecast.audio",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://www.filmibeat.com/img/popcorn/profile_photos/atif-aslam-774.jpg",
+        "name": "Atif aslam",
+        "url": "https://drive.uber.radio/uber/bollywoodatifaslam/icecast.audio",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://cdn.citatis.com/img/a/14/21204.v8.jpg",
+        "name": "Sonu nigam",
+        "url": "http://drive.uber.radio/uber/bollywoodsonunigam/icecast.audio",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://hindiradioapp.com/images/badshah.jpg",
+        "name": "Badshah Radio",
+        "url": "http://drive.uber.radio/uber/bollywoodbadshah/icecast.audio",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://hindiradioapp.com/images/armaan.jpg",
+        "name": "Armaan Malik",
+        "url": "http://drive.uber.radio/uber/bollywoodarmaanmalik/icecast.audio",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://farm5.staticflickr.com/4494/23882771378_9607330705_z.jpg",
+        "name": "Radio Retro Bollywood",
+        "url": "http://stream.zeno.fm/g372rxef798uv",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://media2.bollywoodhungama.in/wp-content/uploads/2016/12/Alka-Yagnik2-346x260.jpg",
+        "name": "Alka yagni",
+        "url": "https://shemaroomusicradio.shemaroo.com/bollywoodmusic/alkayagnik_aac/playlist.m3u8",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/radioadda.jpg",
+        "name": "Radio Adda",
+        "url": "http://adda.riggrodigital.com:8160/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/himalradio.jpg",
+        "name": "Himal Classics",
+        "url": "https://streaming.webhostnepal.com/8012/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/radiowow.jpg",
+        "name": "Radio WOW",
+        "url": "http://stream.zeno.fm/c6k6mdbst5quv",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/desidance.jpg",
+        "name": "Desi Dance",
+        "url": "https://usa6.fastcast4u.com/proxy/vinsingh?mp=/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://liveradios.in/wp-content/uploads/desi-hits.jpg",
+        "name": "Desi Hits 2000",
+        "url": "https://www.desizoneradio.com/relay2",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/bigmelodies.jpg",
+        "name": "Big Melodies",
+        "url": "https://funasia.streamguys1.com/live9",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://onlineradiofm.in/assets/image/radio/180/kishhorekumar.png",
+        "name": "Kishor Kumar",
+        "url": "https://node-11.zeno.fm/0ghtfp8ztm0uv.aac",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "pic/vividh.png",
+        "name": "Air Vividh Bharati",
+        "url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://live.staticflickr.com/65535/50427082341_dfd0424476_n.jpg",
+        "name": "Bhakti Sangeet",
+        "url": "http://stream.zeno.fm/ut3kgm1vsa0uv",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://radiosindia.com/images/radioshruti.jpg",
+        "name": "Radio shruti",
+        "url": "https://rs.suricloud.com/radio/8000/radio.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/latamangeshkarradio.jpg",
+        "name": "Lata Mangeshkar",
+        "url": "http://stream.zeno.fm/87xam8pf7tzuv",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/ashabhosleradio.jpg",
+        "name": "Asha Bhosle Radio",
+        "url": "http://stream.zenolive.com/55dqsbewxwzuv",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "pic/air-patiala.jpg",
+        "name": "AIR Patiala",
+        "url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio163/playlist.m3u8",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "pic/air-bhatinda.jpg",
+        "name": "AIR Bhatinda",
+        "url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio117/playlist.m3u8",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/radioanardana.jpg",
+        "name": "Radio Anardana",
+        "url": "http://85.25.185.202:8055/;",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/bollyhitsradio.jpg",
+        "name": "Bolly Hits Radio",
+        "url": "https://hoth.alonhosting.com:1100/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/eawazradio.jpg",
+        "name": "Eawaz Radio",
+        "url": "http://s23.myradiostream.com:7764/;",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/radiojhanj.jpg",
+        "name": "Radio Jhanj",
+        "url": "http://jhanj.riggrodigital.com:8046/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/radiosaptarang.jpg",
+        "name": "Radio Saptrang",
+        "url": "http://malta2044.startdedicated.com:8138/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/jusradio.jpg",
+        "name": "Jus Radio",
+        "url": "http://juspunjabradio.serverroom.us:6680/;",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/radiorccaprice.jpg",
+        "name": "RC Caprice",
+        "url": "http://79.120.39.202:9089/;",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/kissanradio.jpg",
+        "name": "Kissan Radio",
+        "url": "http://streamasiacdn.atc-labs.com/kisanfm.aac",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "pic/bollywood-beyond11.png",
+        "name": "Bollywood Radio and Beyond",
+        "url": "http://185.80.220.12:8046/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/hotnowbollywoodradio1.jpg",
+        "name": "Hot Now Bollywood",
+        "url": "http://103.16.47.70:7222/;stream.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/rangeelaradio.jpg",
+        "name": "Rangeela Radio",
+        "url": "http://malta2044.startdedicated.com:8134/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://pbs.twimg.com/profile_images/1024400715895136256/ya7ODreI_400x400.jpg",
+        "name": "HUMM FM",
+        "url": "https://cp12.serverse.com/proxy/hummfm?mp=/live",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://cdn-profiles.tunein.com/s121492/images/logoq.png?t=636259",
+        "name": "radioBollyFM",
+        "url": "http://stream.radiobollyfm.in:8201/hd",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/air.jpg",
+        "name": "AIR Almora",
+        "url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio122/playlist.m3u8",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/air.jpg",
+        "name": "AIR Patna",
+        "url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio087/playlist.m3u8",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://mytuner.global.ssl.fastly.net/media/tvos_radios/abfnv9bmgfkh.jpg",
+        "name": "Bhojpuriya FM",
+        "url": "http://streaming.softnep.net:8143/;",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/mohammedrafiradio.jpg",
+        "name": "Mohammed Rafi Radio",
+        "url": "http://stream.zenolive.com/161u376u2gruv",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/kumarsanu.jpg",
+        "name": "Kumar Sanu",
+        "url": "http://stream.zenolive.com/602qmg5ts0quv",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/hindimusicradio.jpg",
+        "name": "Hindi Music Radio",
+        "url": "http://stream.zenolive.com/8e9q38tg7zquv",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/radiojunction.jpg",
+        "name": "Radio Junction",
+        "url": "http://85.25.185.202:8152/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/radiodabang.jpg",
+        "name": "Radio Dabang 105.3 Houston",
+        "url": "http://ca6.rcast.net:8052/;stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/radiooliveclub.jpg",
+        "name": "Radio Olive Club",
+        "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_OLIVE_CLUB_S04_SC",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://shortfilmsite.com/images/radioolivehits.jpg",
+        "name": "Radio Olive Hits",
+        "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_OLIVE_HITS_S02_SC",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "pic/abeeradio.png",
+        "name": "Abee radio",
+        "url": "https://abee.radioca.st/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "pic/bollywood-punjabi-radio-logo.png",
+        "name": "Bollywood Punjabi Radio",
+        "url": "http://node-18.zeno.fm/1k0y9f0cm0quv?rj-ttl=5&rj-tok=AAABboRo2dYAx9HyD1m-UZeG3w",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "pic/shiva.png",
+        "name": "Bhakti World - Shiva",
+        "url": "http://hot.out.airtime.pro:8000/hot_a",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "pic/hanuman.jpg",
+        "name": "Bhakti World - Hanuman",
+        "url": "http://2bhanuman.out.airtime.pro:8000/2bhanuman_a",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "pic/ganesha.jpg",
+        "name": "Bhakti World - Ganesh",
+        "url": "http://radio2bindia.out.airtime.pro:8000/radio2bindia_a",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://cdn.onlineradiobox.com/img/logo/8/79898.v1.png",
+        "name": "Bhakti World",
+        "url": "http://ibadat.out.airtime.pro:8000/ibadat_a",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://i1.sndcdn.com/avatars-000246714889-8qel5x-t500x500.jpg",
+        "name": "Australian Indian Radio",
+        "url": "http://webcast.indianradio.net.au:8000/;",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://www.liveonlineradio.net/wp-content/uploads/2010/11/easy96.jpg",
+        "name": "Easy 96",
+        "url": "http://ice8.securenetsystems.net/EASY96",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://cdn.onlineradiobox.com/img/logo/3/29303.png",
+        "name": "iWiFM",
+        "url": "http://s2.myradiostream.com:29270/;",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "pic/RadioJSR.png",
+        "name": "JSR Radio",
+        "url": "http://198.7.59.28:8078/stream/1/",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://mytuner.global.ssl.fastly.net/media/tvos_radios/pdLYxmgsuN.png",
+        "name": "Tune India Radio",
+        "url": "https://s2.radio.co/se5e166e2f/listen",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "pic/radioteental.jpg",
+        "name": "Radio Teentaal FM",
+        "url": "http://s1.voscast.com:9484/;stream.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "pic/shreeram.png",
+        "name": "2B! Radio Sangam Shri Ram",
+        "url": "http://dard.out.airtime.pro:8000/dard_a",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "pic/krishna.png",
+        "name": "2B! Radio Sangam Krishna",
+        "url": "http://millenniumhits.out.airtime.pro:8000/millenniumhits_a",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "pic/gurun.png",
+        "name": "2B! Radio Sangam Guruvar",
+        "url": "http://iskon2b.out.airtime.pro:8000/iskon2b_a",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "http://static.radio.net/images/broadcasts/62/d4/111184/1/c175.png",
+        "name": "Hindi International",
+        "url": "http://radio.bongonet.net:8012/rhi",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "pic/cina.jpg",
+        "name": "CINA 1650 AM",
+        "url": "http://ice8.securenetsystems.net/CINA?&playSessionID=38D1C936-C443-7619-6C4477E916F7CC6B",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://us0-cdn.onlineradiobox.com/img/logo/5/62055.v13.png",
+        "name": "Caprice Radio Classical",
+        "url": "http://79.111.14.76:9021/",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "pic/hum.jpg",
+        "name": "Hum Safar",
+        "url": "http://ice2.securenetsystems.net/HUMSAFAR",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "pic/awz.jpg",
+        "name": "Awaz FM",
+        "url": "http://icecast.commedia.org.uk:8000/awaz.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "pic/2b.png",
+        "name": "2B Radio Love",
+        "url": "http://ibadat.out.airtime.pro:8000/ibadat_b",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://cdn-radiotime-logos.tunein.com/s116331q.png",
+        "name": "Spice FM",
+        "url": "http://philae.shoutca.st:8212/stream",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "pic/ristey.jpg",
+        "name": "Radio Ristey",
+        "url": "http://cast5.servcast.net:8048/;stream.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://mytuner.global.ssl.fastly.net/media/tvos_radios/CjM6uS59tH.png",
+        "name": "Hum FM",
+        "url": "http://ice10.securenetsystems.net/HUMFM?&playSessionID=CC1A4123-9A56-75AA-610EA26267D92BEF",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "pic/madhuban.jpg",
+        "name": "Madhuban Radio",
+        "url": "http://icecast.bkwsu.eu/radiomadhuban.ogg",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://mytuner.global.ssl.fastly.net/media/tvos_radios/3EEDvrC5cF.png",
+        "name": "Bombay Beats 1 FM",
+        "url": "http://sc-bb.1.fm:8017/",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://cdn.webrad.io/images/logos/onlineradios-in/taal-hindi.png",
+        "name": "Taal Radio FM",
+        "url": "http://radio.punjabrocks.com:9988/stream/1/",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "pic/lyca.jpg",
+        "name": "Lyca Radio Fm",
+        "url": "http://tx.sharp-stream.com/http_live.php?i=1458.mp3",
+        "category": "Hindi FM Radios"
+    },
+    {
+        "logo": "https://cdn.onlineradiobox.com/img/logo/2/4002.v1.png",
+        "name": "Luminous Radio - Hindi",
+        "url": "http://192.111.140.6:8601/stream",
+        "category": "Hindi FM Radios"
+    }
 ]
