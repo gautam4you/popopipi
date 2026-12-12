@@ -18,6 +18,11 @@
 			"id": "1"
 			
 		},
+		{
+"name": "Artist Radio",
+"url": "LatestRadio/artist_fm.json",
+"id": "8"
+},
 			   {
 			"name": "South Radio",
 			"url": "LatestRadio/Tamil/south_radio.json",
