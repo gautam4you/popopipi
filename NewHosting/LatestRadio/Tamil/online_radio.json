@@ -1,3 +1,643 @@
+[
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/03/Puradsi-Fm-8D-1-1.png",
+    "name": "Puradsifm 8D",
+    "url": "http://apipermission.southradios.net/play/puradsifm"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/12/Radio-Mathuram.png",
+    "name": "Radio Mathuram",
+    "url": "http://apipermission.southradios.net/play/radiomathuram"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/08/tamilkuyil.png",
+    "name": "Tamilkuyil FM",
+    "url": "http://live.tamilkuyilradio.com:8095/tamilkuyil"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/mirchy-toptucker.png",
+    "name": "Mirchi Top Tukkar",
+    "url": "http://mirchitoptucker-lh.akamaihd.net/i/MirchiTopTucker_1_1@66103/master.m3u8"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/08/lankasri-fm-1.png",
+    "name": "Lankasri Fm",
+    "url": "http://5984.cloudrad.io:8032/;stream.mp3"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2016/10/radio-city-tamil-1.png",
+    "name": "Radio City Tamil",
+    "url": "http://prclive1.listenon.in:9948/;"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2016/10/Sooriyan-FM-1.png",
+    "name": "Sooriyan FM",
+    "url": "https://eu10b.serverse.com:1936/sooriyanfm/sooriyanfm/playlist.m3u8"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2016/10/tamilfm-89.4-1.png",
+    "name": "Tamil 89.4 FM",
+    "url": "http://31.14.40.150:9000/;"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/08/muthamil-fm.png",
+    "name": "Muthamil Fm",
+    "url": "http://radio.massstream.net/8050/stream"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/radiogilli-1.png",
+    "name": "Radio Gilli UAE",
+    "url": "http://ca10.rcast.net:8032/;stream.mp3"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/minal.png",
+    "name": "Minnal FM",
+    "url": "http://minnalfmmobile.secureswiftcontent.com/memorystreams/HLS/rtm-ch021/rtm-ch021-96000.m3u8"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2018/05/eastfm-1.png",
+    "name": "East FM 102.7",
+    "url": "http://174.142.215.249:9966/;"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/08/MaduraMalliFM-1-2.png",
+    "name": "MaduraMalli FM",
+    "url": "http://live.tamilkuyilradio.com:8030/maduramallifm"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/09/RadioBeat.png",
+    "name": "Radio Beat",
+    "url": "http://listen.openstream.co/3372/audio"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/CMR-FM-online-1.png",
+    "name": "CMR Tamil HD Canadian Fm 2",
+    "url": "http://live.cmr24.net:8081/CMR/CMR-MQ/icecast.audio"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/CMR-Tamil-HD.png",
+    "name": "CMR Tamil HD Canadian Fm 1",
+    "url": "http://live.cmr24.net:8081/CMR/TamilHD-MQ/icecast.audio"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/06/Star-FM-1.png",
+    "name": "Star FM",
+    "url": "https://s1.voscast.com:8735/stream"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2018/01/slbc-thendral-1.png",
+    "name": "SLBC Thendral FM 104.7",
+    "url": "https://radioindia.net/radio/slbc/icecast.audio"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2017/12/slbctamil-1.png",
+    "name": "SLBC Tamil",
+    "url": "http://eapps-cs.herokuapp.com/http://220.247.227.6:8000/Tnsstream"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2017/12/yaalfm-1.png",
+    "name": "Slbc Yaal Fm",
+    "url": "http://eapps-cs.herokuapp.com/http://220.247.227.6:8000/Yaalstream"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Star-Tamil-Radio.png",
+    "name": "Star Tamil Radio",
+    "url": "http://s3.voscast.com:8402/.mp3"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/10/starradiotamil.png",
+    "name": "Star Radio Tamil",
+    "url": "https://ample-06.radiojar.com/7pzbvyzb7a0uv"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2018/06/imaifm-1.png",
+    "name": "Imai FM",
+    "url": "http://109.169.23.22:28976/;"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/10/thenaruvifm.png",
+    "name": "Thenaruvi Fm",
+    "url": "http://eu8.fastcast4u.com/proxy/thenaruvifm?mp=/1"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2016/10/CTR-24-Tamil-Radio-1.png",
+    "name": "CTR 24 Tamil Radio",
+    "url": "http://198.27.66.225:8498/stream.mp3"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2016/10/ibctamil-1.png",
+    "name": "IBC tamil radio",
+    "url": "http://38.96.148.226:6176/;stream.mp3"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2016/10/etr-1.png",
+    "name": "Europe Tamil radio",
+    "url": "http://37.187.93.104:8054/stream"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2016/10/ustamil-1.png",
+    "name": "US Tamil FM",
+    "url": "http://streaming.radio.co/s0cfc93915/listen"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2019/03/Karur-Thedal-FM-1.png",
+    "name": "Karur Thedal FM",
+    "url": "http://play.karur.thedalfm.com/"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2019/04/Hosur-Thedal-FM-1-1.png",
+    "name": "Hosur Thedal FM",
+    "url": "http://pollux.shoutca.st:9044/stream_medium"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/09/Uri-Tamil-Radio.png",
+    "name": "Uri Tamil Radio",
+    "url": "http://stream.zenolive.com/u8nt64f6sfeuv"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2018/06/gtr-1.png",
+    "name": "GTR FM Online",
+    "url": "http://eu4.fastcast4u.com:5252/;stream.mp3"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2016/10/a9-1.png",
+    "name": "A9 Tamil Radio",
+    "url": "http://a9radio1-a9media.radioca.st/stream"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2016/10/a9-1.png",
+    "name": "A9 Old Hits",
+    "url": "https://a9oldhits-a9media.radioca.st/stream"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2016/10/a9-1.png",
+    "name": "A9 New Hits",
+    "url": "https://a9newhits-a9media.radioca.st/stream"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/11/Radio-Suno-Tamil.png",
+    "name": "Radio Suno Tamil",
+    "url": "https://21313.live.streamtheworld.com/SUNO917.mp3"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/12/Anandham-Fm.png",
+    "name": "Anandham Fm",
+    "url": "http://161.97.135.229:8040/stream"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2019/12/pasanga-1.png",
+    "name": "Pasanga FM",
+    "url": "http://s7.voscast.com:10864/;"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2019/12/natrinai-1.png",
+    "name": "Natrinai fm",
+    "url": "http://centova32.instainternet.com/proxy/sasi?mp=/1"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/08/Tamilosai-.png",
+    "name": "Tamilosai Fm",
+    "url": "http://149.56.157.81:4566/;"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/VaanamFM-Tamil.png",
+    "name": "VaanamFM Tamil",
+    "url": "http://62.210.10.4:8106/;stream/"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/10/sirpi-fm.png",
+    "name": "Sirpi Fm",
+    "url": "http://sirpifm.radioca.st/stream"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/download.png",
+    "name": "Radio Palamadom",
+    "url": "http://stream.zenolive.com/eth46290fnruv.aac"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/08/SiruthaifM-1.png",
+    "name": "Siruthai FM",
+    "url": "http://eu3.fastcast4u.com/proxy/skajanee?mp=/;"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/08/Radio-Paramankurichi-1-1.png",
+    "name": "Radio Paramankurichi",
+    "url": "http://vpmurugun.radioca.st/autodj"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2019/12/Arni-City-FM-1.png",
+    "name": "Arni City FM",
+    "url": "http://192.95.39.65:5018/"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Shakti-FM-1.png",
+    "name": "Shakthi FM",
+    "url": "https://radioindia.net/radio/shaki/icecast.audio"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2019/07/Marina-Fm.png",
+    "name": "Marina Fm",
+    "url": "http://192.95.39.65:5048/;"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/09/TamilakaramFM.png",
+    "name": "Tamilakaram FM",
+    "url": "http://144.217.195.24:8026/stream"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/09/Thaen-Tamil-Osai.png",
+    "name": "Thaen Tamil Osai",
+    "url": "http://178.33.135.245:3616/stream"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Tube-Tamil-Fm.png",
+    "name": "Tube Tamil Fm",
+    "url": "http://s2.voscast.com:12084/.mp3"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/08/Radio-Madurai-1.png",
+    "name": "Radio Madurai",
+    "url": "http://192.95.39.65:5328/;"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/09/Karthigai-fm.png",
+    "name": "Karthigai Fm",
+    "url": "http://opportunity.shoutca.st:8237/1;"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/08/kodai-ragam.png",
+    "name": "Kodai Ragam",
+    "url": "http://stream.zeno.fm/urvp16bqnd0uv"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Kalai-FM.png",
+    "name": "Kalai FM",
+    "url": "http://stream.zenolive.com/2vghnwshsqzuv.aac"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Anbu-Fm.png",
+    "name": "Anbu Fm",
+    "url": "http://stream.zeno.fm/5csru2np4bruv"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Dance-Tamizha-fm.png",
+    "name": "Dance Tamizha fm",
+    "url": "http://ample-zeno-07.radiojar.com/8qaharre56duv.mp3"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/09/Nmathu-FM.png",
+    "name": "Namathu FM - France",
+    "url": "http://s3.voscast.com:10526/stream"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/pollachi-fm.png",
+    "name": "Pollachi FM",
+    "url": "http://104.200.16.182:8000/stream"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Naga-FM.png",
+    "name": "Naga FM",
+    "url": "http://songs.nagafm.com:8006/;stream.mp3"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/radio-gethu.png",
+    "name": "Radio Gethu",
+    "url": "http://198.50.156.92:8902/;stream.mp3"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Tamil-Mirror.png",
+    "name": "Tamil Mirror",
+    "url": "http://s6.voscast.com:7888/;stream.mp3"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/APM-FM.png",
+    "name": "APM FM",
+    "url": "http://s24.myradiostream.com/14808/;"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/nammmaradiohd.png",
+    "name": "Namma Radio HD",
+    "url": "http://stream.zenolive.com/cwgesdu01uquv.aac"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/tamil-murasam-.png",
+    "name": "Tamil Murasam",
+    "url": "http://tamilmurasam.radioca.st/stream"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Jil-Jil-radio.png",
+    "name": "Jil Jil radio",
+    "url": "http://149.56.157.81:8487/stream"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Athiradi-tamil-radio.png",
+    "name": "Athiradi Tamil Radio",
+    "url": "http://streamer.radio.co/s688f110d0/listen"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Radio-Tamizha.png",
+    "name": "Radio Tamizha",
+    "url": "http://107.182.231.73:7182/stream"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/08/Amudham-FM.png",
+    "name": "Amudham FM",
+    "url": "http://144.217.195.24:8582/stream"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/TTF-Tamil-Thai-FM-.png",
+    "name": "Tamilthai Fm",
+    "url": "http://ttrlive.com:8010/;"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/08/Magizhchi-FM-1.png",
+    "name": "Magizhchi FM",
+    "url": "http://149.56.157.81:20047/"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Inba-thamil-oli-FM.png",
+    "name": "Inba Thamil Oli FM",
+    "url": "http://192.99.17.12:4626/inbathamil"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Jaffna-.png",
+    "name": "Jaffna Fm",
+    "url": "http://jtrfm.ddnss.de:8000/;stream.mp3"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Abc-tamil-.png",
+    "name": "Abc Tamil Radio",
+    "url": "http://eu8.fastcast4u.com/proxy/ailevdcu?mp=/;"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/vettrioli.png",
+    "name": "Vettri Oli Fm",
+    "url": "http://s2.voscast.com:12136/;"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Sai-FM.png",
+    "name": "Sai FM",
+    "url": "http://s2.voscast.com:9742/;"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Capital-FM-.png",
+    "name": "Capital FM",
+    "url": "http://ca4.rcast.net:8060/;stream.mp3"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Soup-FM.png",
+    "name": "Soup FM",
+    "url": "http://usa7.fastcast4u.com:8808/soupfm"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Club-house-FM.png",
+    "name": "Club house FM",
+    "url": "http://5.135.154.91:8302/;stream.mp3"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/JTR-FM.png",
+    "name": "JTR FM",
+    "url": "http://195.154.217.103:8175/stream"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2018/06/Time-FM-Toronto.png",
+    "name": "Time FM Toronto",
+    "url": "http://stream.zeno.fm/t90c9019hrruv"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/08/Mellisai-Fm.png",
+    "name": "Mellisai Fm",
+    "url": "http://stream.zeno.fm/8zf3hbbey4zuv"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Natpu-FM-online.png",
+    "name": "Natpu FM",
+    "url": "http://167.114.131.90:5014/;stream.mp3"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Chandru-FM-online.png",
+    "name": "Chandru FM",
+    "url": "http://sg1.fastcast4u.com:5000/1"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/MTR-Fm.png",
+    "name": "MTR Fm Radio",
+    "url": "http://192.184.9.158:8864/;"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/anbolifm.png",
+    "name": "Anboli FM France",
+    "url": "http://212.83.172.11:8643/;stream.mp3"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/vannathamil.png",
+    "name": "Vannathamil Fm",
+    "url": "http://vtrfm.com:8050/sid=1/stream.mp3"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/09/Thirai-Fm-.png",
+    "name": "Thirai Fm",
+    "url": "http://stream.zenolive.com/nwmuzqy4ya0uv"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/aadavan-1.png",
+    "name": "Athavan Radio",
+    "url": "http://s1.voscast.com:9038/mountpoint"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/iYalisai-Radio-1.png",
+    "name": "iYalisai Radio",
+    "url": "http://andromeda.shoutca.st:9350/;"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/CTBC-Radio-1.png",
+    "name": "CTBC Radio",
+    "url": "http://ctbcfmradio.primcast.com:4086/;stream.mp3"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/nakshatra.png",
+    "name": "Nakshatra Radio",
+    "url": "http://19253.live.streamtheworld.com:80/NAKSHATRA_S01AAC_SC"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/thrraaga.png",
+    "name": "THR Raaga Fm Malaysia",
+    "url": "http://astro3.rastream.com/raaga.android"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Vegam-Fm-1.png",
+    "name": "Vegam Fm",
+    "url": "http://vtr24.com:8000/;stream.nsv&type=mp3"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/olofm.png",
+    "name": "Oli Fm",
+    "url": "http://22393.live.streamtheworld.com:80/OLI968FMAAC.aac"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/chennairadio.png",
+    "name": "Chennai Radio",
+    "url": "http://api.chennairadio.ca:8000/stream"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Tamil-Australian-FM-2.png",
+    "name": "Tamil Australian FM",
+    "url": "http://s7.viastreaming.net:7920/;stream.mp3"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/smrticsm-tsmil.png",
+    "name": "American Tamil Radio",
+    "url": "http://69.46.24.226:7188/stream"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Pulikalinkural-HD-1.png",
+    "name": "Pulikalinkural HD",
+    "url": "http://174.36.206.197:7006/;stream.mp3"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Varnam-FM-1.png",
+    "name": "Varnam FM",
+    "url": "http://198.178.123.8:8402/;stream.mp3"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Tamil-Sun-FM-1.png",
+    "name": "Tamil Sun FM",
+    "url": "http://192.99.4.210:3596/;stream.mp3"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Vasantham-FM-1.png",
+    "name": "Vasantham FM",
+    "url": "https://cp12.serverse.com/proxy/vasanthamfm?mp=/stream"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Kalasam-Fm-1.png",
+    "name": "Kalasam Fm",
+    "url": "http://sc1.streamingpulse.com:8084/stream"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Abinayam-FM-1.png",
+    "name": "Abinayam FM",
+    "url": "http://192.99.170.8:5756/;"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/2020/09/Malayagam-FM.png",
+    "name": "Malayagam FM",
+    "url": "https://malayagamfm.radioca.st/stream"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Chellam-FM-1.png",
+    "name": "Chellam FM",
+    "url": "http://usa17.fastcast4u.com/proxy/svickine/?mp=/stream2"
+  },
+  {
+    "category": "Tamil FM Radios",
+    "logo": "http://hdfmradio.com/wp-content/uploads/Geethavani-online-1.png",
     "name": "Geethavani Online",
     "url": "http://149.56.234.138:8037/;"
   },
