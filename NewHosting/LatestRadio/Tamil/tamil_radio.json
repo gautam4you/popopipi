@@ -18,15 +18,9 @@
 },
 {
 "category": "Tamil FM Radios",
-"logo": "https://shortfilmsite.com/images/tamilfm1.jpg",
-"name": "Tamil FM",
-"url": "http://shaincast.caster.fm:47814/listen.mp3"
-},
-{
-"category": "Tamil FM Radios",
 "logo": "https://shortfilmsite.com/images/sooriyanfm1a.png",
 "name": "Sooriyan FM",
-"url": "http://209.133.216.3:7071/;"
+"url": "https://radio.lotustechnologieslk.net:8006/;stream.mp3"
 },
 {
 "category": "Tamil FM Radios",
@@ -38,55 +32,25 @@
 "category": "Tamil FM Radios",
 "logo": "https://shortfilmsite.com/images/vasanthamfm1.jpg",
 "name": "Vasantham FM",
-"url": "http://108.61.34.50:7229/stream"
-},
-{
-"category": "Tamil FM Radios",
-"logo": "https://shortfilmsite.com/images/tv/thanthitv.jpg",
-"name": "Thanthi News Audio",
-"url": "http://vidcdn.vidgyor.com/thanthi-origin/liveabr/thanthi-origin/live4/chunks.m3u8"
-},
-{
-"category": "Tamil FM Radios",
-"logo": "https://shortfilmsite.com/images/puth.jpg",
-"name": "PuthiyaThalaimurai Audio",
-"url": "http://m-c18-j2apps.s.llnwi.net/hls/0727.PuthiyaThalaimurai.in_144p/index.m3u8"
-},
-{
-"category": "Tamil FM Radios",
-"logo": "https://shortfilmsite.com/images/samugam-fm.jpg",
-"name": "Samugam FM",
-"url": "https://usa19.fastcast4u.com/eftphimk"
-},
-{
-"category": "Tamil FM Radios",
-"logo": "https://shortfilmsite.com/images/startamilradio.jpg",
-"name": "Star Tamil Radio ",
-"url": "http://198.178.123.8:8402/;stream.mp3"
+"url": "https://cp12.serverse.com/proxy/vasanthamfm?mp=/stream"
 },
 {
 "category": "Tamil FM Radios",
 "logo": "https://shortfilmsite.com/images/bigche.png",
 "name": "Big FM ",
-"url": "http://stream.zeno.fm/r2gn1pgm4qruv"
-},
-{
-"category": "Tamil FM Radios",
-"logo": "https://shortfilmsite.com/images/sooriyanfm1a.png",
-"name": "Sooriyan FM ",
-"url": "https://eu10b.serverse.com:1936/sooriyanfm/sooriyanfm/playlist.m3u8"
+"url": "http://radios.crabdance.com:8002/4"
 },
 {
 "category": "Tamil FM Radios",
 "logo": "https://shortfilmsite.com/images/tamilisaifm.jpg",
 "name": "Tamil Isai FM",
-"url": "http://s2.free-shoutcast.com:18244/;stream.mp3"
+"url": "https://isaifm-prabak78.radioca.st/stream"
 },
 {
 "category": "Tamil FM Radios",
 "logo": "https://shortfilmsite.com/images/lankasrifm.jpg",
 "name": "Lankasri FM ",
-"url": "http://144.217.203.227/stream"
+"url": "http://5984.cloudrad.io:8032/;stream.mp3"
 },
 {
 "category": "Tamil FM Radios",
@@ -98,7 +62,7 @@
 "category": "Tamil FM Radios",
 "logo": "https://shortfilmsite.com/images/radiocity.jpg",
 "name": "Radio City Tamil",
-"url": "https://prclive4.listenon.in/Tamil"
+"url": "http://radios.crabdance.com:8002/5"
 },
 {
 "category": "Tamil FM Radios",
@@ -110,7 +74,7 @@
 "category": "Tamil FM Radios",
 "logo": "https://shortfilmsite.com/images/eastfm.jpg",
 "name": "East FM 102.7 CA",
-"url": "http://174.142.215.249:9966/;"
+"url": "https://centova.radioservers.biz/proxy/eastfmc1/stream"
 },
 {
 "category": "Tamil FM Radios",
