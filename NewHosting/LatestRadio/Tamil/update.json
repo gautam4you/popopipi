@@ -14,7 +14,7 @@
       "domain": "https://gynaecocratic-null.000webhostapp.com",
 	"CategoriesList": [{
 			"name": "Tamil Radio",
-			"url": "LatestRadio/Tamil/tamil_live.json",
+			"url": "LatestRadio/Tamil/tamil_radio.json",
 			"id": "1"
 			
 		},
