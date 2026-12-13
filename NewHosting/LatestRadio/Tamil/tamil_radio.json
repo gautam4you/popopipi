@@ -78,39 +78,21 @@
 },
 {
 "category": "Tamil FM Radios",
-"logo": "https://shortfilmsite.com/images/thetamilradio.jpg",
-"name": "The Tamil radio UAE",
-"url": "https://listen.radioking.com/radio/378481/stream/429232"
-},
-{
-"category": "Tamil FM Radios",
-"logo": "https://shortfilmsite.com/images/reelsradio.jpg",
-"name": "Reels Radio",
-"url": "http://stream.radiojar.com/6edv42tu6k8uv"
-},
-{
-"category": "Tamil FM Radios",
 "logo": "https://shortfilmsite.com/images/trttamiloli.jpg",
 "name": "TRT Tamil Oli",
-"url": "http://91.121.165.41:9035/stream.mp3"
+"url": "https://radio13.pro-fhi.net:19236/stream.mp3"
 },
 {
 "category": "Tamil FM Radios",
 "logo": "https://shortfilmsite.com/images/minnalfm.jpg",
 "name": "Minnal FM MY",
-"url": "http://minnalfmmobile.secureswiftcontent.com/memorystreams/HLS/rtm-ch021/rtm-ch021.m3u8"
+"url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MINNAL_FMAAC_SC"
 },
 {
 "category": "Tamil FM Radios",
 "logo": "https://shortfilmsite.com/images/athavan.png",
 "name": "Athavan Radio SL",
 "url": "http://s1.voscast.com:9038/stream"
-},
-{
-"category": "Tamil FM Radios",
-"logo": "https://shortfilmsite.com/images/omgtamilradio.jpg",
-"name": "OMG Tamil Radio",
-"url": "https://streaming.radio.co/s483b182c4/listen"
 },
 {
 "category": "Tamil FM Radios",
