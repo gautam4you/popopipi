@@ -96,33 +96,15 @@
 },
 {
 "category": "Tamil FM Radios",
-"logo": "https://shortfilmsite.com/images/tamilmrtfm.jpg",
-"name": "Tamil MRT FM",
-"url": "https://server.unicast2u.com/radio/8320/stream"
-},
-{
-"category": "Tamil FM Radios",
 "logo": "https://shortfilmsite.com/images/radiomadurai.jpg",
 "name": "Radio Madurai",
-"url": "http://192.95.39.65:5328/;"
-},
-{
-"category": "Tamil FM Radios",
-"logo": "https://shortfilmsite.com/images/maduraitamillanradio.jpg",
-"name": "Madurai Tamilan",
-"url": "http://161.97.135.229:8150/stream"
+"url": "https://osaicast1.angalainnovations.in/radio/8070/radio.mp3"
 },
 {
 "category": "Tamil FM Radios",
 "logo": "https://shortfilmsite.com/images/tamilfocus.jpg",
 "name": "Focus Thamil Radio",
-"url": "http://s1.voscast.com:10264/stream"
-},
-{
-"category": "Tamil FM Radios",
-"logo": "https://shortfilmsite.com/images/hosurfm.jpg",
-"name": "Hosur FM",
-"url": "https://hosurfm-spiritualfm2.radioca.st/stream"
+"url": "https://stream.vaanamfm.com/listen/focusthamil/radio.mp3"
 },
 {
 "category": "Tamil FM Radios",
