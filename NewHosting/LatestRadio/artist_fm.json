@@ -8,7 +8,7 @@
      "unlockType": "rewarded_ad",
      "unlockDuration": 24,
      "isActive": true,
-     "lockMessage": "Watch an ad to unlock this station"
+     "lockMessage": "Unlock this station and enjoy 24 hours of uninterrupted listening. Just watch a short video!"
   },
   {
     "logo": "http://tamilfmradios.com/images/arjitsinghradio.webp",
@@ -92,7 +92,12 @@
     "logo": "http://tamilfmradios.com/images/himesh.webp",
     "name": "Himesh Reshammiya",
     "url": "https://stream.zeno.fm/wg53ebxp8hhvv",
-    "category": "Artist Radios"
+    "category": "Artist Radios",
+     "isLocked": true,
+     "unlockType": "rewarded_ad",
+     "unlockDuration": 12,
+     "isActive": true,
+     "lockMessage": "Unlock this station and enjoy 24 hours of uninterrupted listening. Just watch a short video!"
   },
   {
     "logo": "http://tamilfmradios.com/images/aziz.webp",
