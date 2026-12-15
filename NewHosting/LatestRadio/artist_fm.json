@@ -3,7 +3,12 @@
     "logo": "http://tamilfmradios.com/images/kumarsanu.webp",
     "name": "Kumar Sanu Radio",
     "url": "https://stream.zeno.fm/shxt7qxapy8uv",
-    "category": "Artist Radios"
+    "category": "Artist Radios",
+     "isLocked": true,
+     "unlockType": "rewarded_ad",
+     "unlockDuration": 24,
+     "isActive": true,
+     "lockMessage": "Watch an ad to unlock this station"
   },
   {
     "logo": "http://tamilfmradios.com/images/arjitsinghradio.webp",
